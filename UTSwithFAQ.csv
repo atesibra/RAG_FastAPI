@@ -1,0 +1,821 @@
+﻿instruction,output
+"ÜTS’de kayıtlı olan bir kullanıcı, sistemde işlem yaptığı mevcut kullanıcı hesap bilgilerini nasıl görüntüler?","Kullanıcı sisteme giriş yaptıktan sonra ekranın sağ üstünde yer alan kendi ismine tıklar.
+İsme tıklanınca açılan menüden Hesap Bilgilerim butonuna tıklar.
+Açılan Kullanıcı Hesap Detayım penceresindeki Kullanıcı Bilgileri sekmesinde o anda işlem yaptığı kullanıcı
+hesap bilgilerini görüntüler."
+"ÜTS’de kayıtlı olan bir kullanıcı, sistemde işlem yaptığı kullanıcı hesap bilgilerine ait güncel/geçmiş zamanlı
+çalışma kaydı bilgilerini nasıl görüntüler?","Kullanıcı sisteme giriş yaptıktan sonra ekranın sağ üstünde yer alan kendi ismine tıklar.
+İsme tıklanınca açılan menüden Hesap Bilgilerim butonuna tıklar.
+Açılan Kullanıcı Hesap Detayım penceresindeki Çalışma Bilgileri sekmesinde, o anda işlem yaptığı kullanıcı
+hesabının, firmada hangi tarihte hangi görevde çalıştığına dair tüm çalışma kaydı bilgilerini görüntüler."
+"Bir kullanıcı, ÜTS’de birden fazla firmaya kayıtlıysa; firmalardaki kullanıcı hesapları arasında nasıl geçiş
+yapabilir?","Bir kullanıcı birden fazla firmada kayıtlı ise sisteme her giriş yaptığında hangi firma için giriş yapacağı
+sorulmaktadır. Kullanıcı buradan seçtiği firma ile giriş yapabilir.
+Sisteme zaten giriş yapmış olan kullanıcı hesap değiştirip kayıtlı olduğu farklı bir firma ile tekrar giriş yapmak
+istiyorsa;
+Kullanıcı ekranın sağ üstünde yer alan kendi ismine tıklar.
+İsme tıklanınca açılan menüden Hesap Değiştir butonuna tıklar.
+Açılan Kullanıcı Hesap Seçimi penceresinde, kendisinin kayıtlı olduğu firmaları görüntüler.
+O anda işlem yaptığı kullanıcı hesabının olduğu firmanın yanında Seç butonu görünmeyecektir.
+Geçmek istediği firmanın yanındaki Seç butonuna basarak o firmadaki hesabına geçiş yapabilir."
+"Bir kullanıcı, ÜTS’de kayıtlı olan kullanıcı iletişim bilgilerini nasıl günceller?","ÜTS’de kayıtlı bir kullanıcı, Hesap Bilgilerim (bknz. Soru A1-1) penceresindeki İletişim Bilgilerini Güncelle
+butonuna tıklayarak Kullanıcı İletişim Bilgilerini Güncelle penceresini açar.
+E-mail adresini güncelleyecekse, yeni e-mail adresini girer ve Doğrulama Kodu Gönder butonuna basar.
+(Not: Bu butona 1 kere basınız. Çünkü bu butona her basışınızda, mail adresinize yeni bir geçerli doğrulama
+kodu gönderilecek ve önceki gönderilen doğrulama kodları geçersiz sayılacaktır. Ayrıca mail sunucusundaki
+yoğunluktan ötürü doğrulama kodu gönderme işleminde gecikmeler yaşanabileceğini göz önünde
+bulundurunuz.)
+Ekranda Doğrulama Kodu adında yeni bir alan belirir. Bu alana, bir önceki adımda girilen e-mail adresine
+gelen doğrulama kodunu girer.
+Ayrıca eğer telefon numarasını güncelleyecekse, güncel telefon numarasını formata uygun bir şekilde girer.
+Ayrıca ÜTS’deki ilgili bildirimleri e-posta olarak da almak istiyorsa, E-posta Tercihi alanındaki kutucuğu
+tıklayarak seçer.
+Son olarak Güncelle butonuna basarak kullanıcı iletişim bilgilerini günceller."
+"Bir kullanıcının ismi/soy ismi değiştiyse, ÜTS’de bu bilgileri nasıl günceller?","ÜTS’de kayıtlı bir kullanıcı, Hesap Bilgilerim (bknz. Soru A1-1) penceresindeki MERNİS’ten Güncelle
+butonuna basarak MERNİS servisindeki güncel isim ve soy ismini ÜTS’ye taşıyarak ÜTS’de günceller."
+ ÜTS’de bir firmaya kayıtlı olabilecek kullanıcı türleri nelerdir?,"ÜTS’de 3 türde kullanıcı bulunmaktadır: Normal Kullanıcı, Yüksek Görevli Kullanıcı, Yetkili Kullanıcı
+1. Normal Kullanıcı: ÜTS’de yetkili kullanıcı grubuna ait herhangi bir kullanıcı tarafından eklenmiş
+kullanıcılardır. Ait olduğu kullanıcı grubuna göre yapacağı işlemler çeşitlenebilir. Fakat yalnızca yüksek
+görevli kullanıcıların ve yetkili kullanıcıların yapabileceği bazı yetkili işlemleri yapamazlar.
+2. Yüksek Görevli Kullanıcı: Bir kullanıcının, yüksek görevli kullanıcı olarak nitelendirilebilmesi için ÜTS’de
+sahip olması gereken görevler şunlardır: Mesul Müdür, Sorumlu Müdür, Geçici Sorumlu Müdür,
+Sorumlu Teknik Eleman, Teknik Personel, Kalibrasyon Uzmanı, Tıbbi Cihaz Vijilans Sorumlusu. Bu
+görevdeki kullanıcılar Yetkili kullanıcı grubuna ait oldukları için firmanın birçok işlemini yapabilirler.
+Fakat yalnızca firma yetkililerinin yapabileceği bazı yüksek yetkili işlemleri yapamazlar.
+3. Yetkili Kullanıcı: Bir kullanıcının, yetkili kullanıcı olarak nitelendirilebilmesi için ÜTS’de sahip olması
+gereken görevler şunlardır: İmza Yetkilisi, Kurum Yetkilisi, Hastane Sorumlusu. Bu görevdeki
+kullanıcılar, firmadaki tüm işlemleri yapabilirler."
+"Bir firmanın yetkili kullanıcı grubuna ait bir kullanıcısı, yetkili olduğu firmaya Normal Kullanıcı (bknz. Soru
+A1-6) görevinde yeni bir kullanıcıyı nasıl ekler?","Kullanıcı sisteme giriş yaptıktan sonra ekranın solunda yer alan menüden önce Kullanıcı menüsüne sonra
+açılan alt menüden Kullanıcı Hesabı İşlemleri menüsüne tıklar.
+Açılan ekrandaki sağ üstte yer alan Kullanıcı Hesabı Ekle butonuna basar.
+Açılan penceredeki TC Kimlik No alanına, yeni kullanıcı olarak ekleyeceği kullanıcının TC kimlik numarasını
+girer ve Getir butonuna basar.
+Ekranda beliren Kullanıcı Grupları alanından kullanıcıyı hangi kullanıcı grubuna eklemek istediğini seçer ve
+Ekle butonuna basarak kullanıcıyı seçtiği kullanıcı grubu veya gruplarına Normal Kullanıcı görevinde ekler.
+Not: Kullanıcı gruplarından Yetkili Kullanıcı Grubu bile seçilse, eklenen kullanıcının görevi Normal Kullanıcı
+olduğundan ÜTS’de yalnızca firmanın yüksek görevli kullanıcılarının ve yetkili kullanıcılarının yapabileceği
+işleri yapamayacaktır."
+"Bir firmanın yetkili kullanıcı grubuna ait bir kullanıcısı, ÜTS’ye kendisinin eklediği Normal Kullanıcı  görevinde bir kullanıcıyı nasıl pasifleştirebilir?","Kullanıcı sisteme giriş yaptıktan sonra ekranın solunda yer alan menüden önce Kullanıcı menüsüne sonra
+açılan alt menüden Kullanıcı Hesabı İşlemleri menüsüne tıklar.
+Açılan ekrandaki kullanıcı hesabı listesinden pasifleştirmek istediği kullanıcıyı bulur ve TC kimlik numarasının
+üzerine tıklar.
+Açılan Kullanıcı Hesabı Detayı penceresindeki Pasifleştir butonuna basarak kullanıcının firmadaki görevini
+pasifleştirir. Pasifleştir butonuna bastıktan sonra pasifleştirme işlemi için bir gerekçe de girilmesi
+gerekmektedir.
+ÜTS’de kullanıcılar sadece pasifleştirilir, tamamen silinemezler. Pasifleştirilen kullanıcılar istenirse daha
+sonra tekrar aktif hale getirilebilirler. "
+"Bir firmanın yetkili kullanıcı grubuna ait bir kullanıcısı, ÜTS’ye kendisinin eklediği Normal Kullanıcı görevinde ve pasifleştirilmiş bir kullanıcıyı nasıl aktifleştirebilir?","Kullanıcı sisteme giriş yaptıktan sonra ekranın solunda yer alan menüden önce Kullanıcı menüsüne sonra
+açılan alt menüden Kullanıcı Hesabı İşlemleri menüsüne tıklar.
+Durum kriterini Pasif olarak seçerek Sorgula butonuna basar.
+Açılan ekrandaki kullanıcı hesabı listesinden aktifleştirmek istediği kullanıcıyı bulur ve TC kimlik numarasının
+üzerine tıklar.
+Açılan Kullanıcı Hesabı Detayı penceresindeki Aktifleştir butonuna basar.
+Açılan Kullanıcı Hesabının Kullanıcı Grupları Güncelle penceresinden kullanıcıyı hangi kullanıcı grubuna veya
+gruplarına atamak istediği seçer ve Aktifleştir butonuna basarak işlemi tamamlar."
+"Bir firmanın yetkili kullanıcı grubuna ait bir kullanıcısı, ÜTS’de eklediği Normal Kullanıcı görevinde bir
+kullanıcının ÜTS’de ait olduğu kullanıcı gruplarını nasıl günceller?","Kullanıcı sisteme giriş yaptıktan sonra ekranın solunda yer alan menüden önce Kullanıcı menüsüne sonra
+açılan alt menüden Kullanıcı Hesabı İşlemleri menüsüne tıklar.
+Açılan ekrandaki kullanıcı hesabı listesinden güncellemek istediği kullanıcıyı bulur ve TC kimlik numarasının
+üzerine tıklar.
+Açılan Kullanıcı Hesabı Detayı penceresindeki Grupları Güncelle butonuna basarak Kullanıcı Hesabının
+Kullanıcı Gruplarını Güncelle penceresini açar.
+Açılan pencerede kullanıcıyı hangi kullanıcı grubuna eklemek istediğini seçerek Güncelle butonuna basar ve
+kullanıcının kullanıcı gruplarını günceller."
+"Bir kullanıcının sistemle alakalı bir şikâyeti, iyileştirme önerisi veya karşılaştığı hatalı bir durum olursa,
+ilgili durumu ÜTS yetkililerine talep sistemi ile nasıl iletir?","Kullanıcı, ÜTS sisteminde kullanıcı olarak kayıtlı değilse;
+o Kullanıcı ÜTS başvuru modülüne giriş yaptıktan sonra ekranın sağ üstünde yer alan TC Kimlik
+Numarasına tıklar.
+o TC Kimlik Numarasına tıklanınca açılan menüden Talep Bildir butonuna tıklayarak Talep Bildir ekranına
+erişir.
+İlgili kullanıcı, ÜTS sisteminde kullanıcı olarak kayıtlıysa;
+o Kullanıcı sisteme giriş yaptıktan sonra ekranın sağ üstünde yer alan kendi ismine tıklar.
+o İsme tıklanınca açılan menüden Talep Bildir butonuna tıklayarak Talep Bildir ekranına erişir.
+Talep Bildir ekranına erişmiş olan kullanıcı bu ekranı kullanarak ilgili durumu detaylarıyla ve mümkünse ilgili
+durumun ekran görüntüsünü çekerek Dosya Seç kısmına yükleyerek talebini iletir.
+İlgili kullanıcı, daha önceden yapmış olduğu tüm taleplerini de Talep Bildir butonunun bir altındaki Tüm
+Taleplerim butonu ile açılan Taleplerimi Listele sayfasından görüntüleyebilir veya talebin durumunu takip
+edebilir."
+"Bir firmanın, ÜTS’de imza yetkilisi olarak kayıtlı olmayan yeni bir imza yetkilisi varsa; bu kullanıcı ÜTS’deki
+firmaya imza yetkilisi olarak nasıl kayıt olabilir?","Öncelikle firmanın imza yetkilisinin MERSİS servisinde de imza yetkilisi olarak tanımlı olması gerekmektedir.
+Bunun için firma yetkilisinin il ticaret sicil müdürlükleri aracılığı ile yeni imza yetkilisi firmalarına ekletmeleri
+gerekmektedir.
+Sonrasında yeni imza yetkilisi olan kullanıcı, ÜTS Başvuru modülüne girdikten sonra ekranın solunda yer alan
+İmza Yetkilisi Kayıtlarım menüsüne tıkladıktan sonra açılan penceredeki İmza Yetkilisi Olarak Kaydol
+butonuna basar.
+Açılan penceredeki Firma No alanına, ÜTS’de kayıtlı olan ve kendisinin imza yetkilisi olarak kayıt olmak
+istediği firmanın firma numarasını girer ve Kaydet butona basarak ÜTS’deki firmaya imza yetkilisi olarak
+kaydolur."
+"Bir firmanın MERSİS servisinde imza yetkililiği sona ermiş, bu yüzden de ÜTS’de otomatik pasifleştirilmiş
+fakat daha sonra MERSİS servisinden tekrar imza yetkililiği başlatılmış bir kullanıcı, ÜTS’deki firmaya imza yetkilisi
+olarak nasıl tekrar kayıt olabilir?","Kullanıcı, ÜTS Başvuru modülüne girdikten sonra ekranın solunda yer alan İmza Yetkilisi Kayıtlarım
+menüsüne tıkladıktan sonra açılan penceredeki İmza Yetkilisi Olarak Kaydol butonuna basar.
+Açılan penceredeki Firma No alanına, ÜTS’de kayıtlı olan ve kendisinin imza yetkilisi olarak kayıt olmak
+istediği firmanın firma numarasını girer ve Kaydet butona basarak ÜTS’deki ilgili firmaya imza yetkilisi olarak
+kaydolur."
+" Bir firmanın, ÜTS’de imza yetkilisi olarak kayıtlı bir kullanıcısı, artık firmanın geçerli imza yetkililerinden
+değilse, bu kullanıcının ÜTS’deki imza yetkililiği nasıl sona erdirilir?"," Öncelikle firma yetkilileri, il ticaret sicil müdürlükleriyle görüşerek imza yetkililiği sona ermiş kullanıcının
+durumunu belirterek, MERSİS servisindeki imza yetkilisi listesinden çıkarttırmaları gerekmektedir.
+Sonrasında firmanın yetkili kullanıcı grubuna ait kullanıcılarından herhangi biri, Firma Bilgilerim ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra butonun üzerinde beliren MERSİS’ten
+Güncelle butonuna basarak"
+"Bir firmanın, ÜTS’de imza yetkilisi olarak kayıtlı olmayan yeni bir imza yetkilisi varsa; bu kullanıcı ÜTS’deki
+firmaya imza yetkilisi olarak nasıl kayıt ettirilebilir?","VEDOP kaynaklı firmanın mevcut imza yetkililerinden herhangi biri, yeni imza yetkilisine ait imza sirküsünün
+orijinal halini veya noter onaylı ıslak imzalı halini ÜTS’deki talep sistemi aracılığı ile TİTCK’ya gönderir.
+TİTCK, ilgili kullanıcıyı firmaya imza yetkilisi olarak ekler."
+"Bir firmanın, ÜTS’de imza yetkilisi olarak kayıtlı olan kullanıcısı artık firmanın geçerli imza yetkililerinden
+değilse; bu kullanıcının ÜTS’deki imza yetkililiği nasıl sona erdirilir?","VEDOP kaynaklı firmanın mevcut imza yetkililerinden herhangi biri, imza yetkilisi değişiklik talebini,
+ÜTS’deki talep sistemi ile TİTCK’ya iletir.
+TİTCK, ilgili imza yetkilisinin firmadaki hesabını pasifleştirir."
+"Bir eczanenin, ÜTS’de mesul müdür olarak kayıtlı olmayan yeni bir mesul müdürü varsa; bu kullanıcı
+ÜTS’deki eczaneye mesul müdür olarak nasıl kayıt ettirilebilir? Ayrıca eski mesul müdürün mesul müdürlüğü nasıl
+sona erdirilir?","Öncelikle eczanenin mesul müdürünün ESY Eczane servisinde de mesul müdür olarak tanımlı olması
+gerekmektedir. Bunun için eczane yetkilisinin il sağlık müdürlükleri ile görüşerek yeni mesul müdürünü
+eczanelerine ekletmeleri gerekmektedir.
+Sonrasında eczanenin yetkili kullanıcı grubuna ait kullanıcılarından herhangi biri, Firma Bilgilerim (bknz. Soru ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra butonun üzerinde beliren ESY’den Güncelle butonuna basar.
+Sistem, ESY servisinde yeni mesul müdür olarak belirlenmiş kullanıcıyı, ÜTS’de firmanın yeni mesul müdürü olarak ekler.
+Sistem, firmanın eski mesul müdürü olarak kayıtlı kullanıcının mesul müdürlüğünü sona erdirir."
+" ÇKYS kaynaklı bir kamu kurumunun, ÜTS’de hastane sorumlusu olarak kayıtlı olmayan yeni bir hastane
+sorumlusu varsa; bu kullanıcı ÜTS’deki kuruma hastane sorumlusu olarak nasıl kayıt ettirilebilir? Ayrıca eski hastane
+sorumlusunun hastane sorumluluğu nasıl sona erdirilir?","Öncelikle hastane sorumlusunun ÇKYS servisinde de hastane sorumlusu olarak tanımlı olması
+gerekmektedir. Bunun için kamu kurumunun yetkililerinin il sağlık müdürlükleri ile görüşerek yeni hastane
+sorumlusunu kuruma ekletmeleri gerekmektedir.
+Sonrasında kurumun yetkili kullanıcı grubuna ait kullanıcılarından herhangi biri, Firma Bilgilerim ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra butonun üzerinde beliren ÇKYS’den
+Güncelle butonuna basar.Sistem, ÇKYS servisinde yeni hastane sorumlusu olarak belirlenmiş kullanıcıyı, ÜTS’de firmanın yeni hastane sorumlusu olarak ekler.
+Sistem, firmanın eski hastane sorumlusu kullanıcısının hastane sorumluluğunu sona erdirir."
+"ÇKYS ruhsatı olan bir firmanın, ÜTS’de mesul müdür olarak kayıtlı olmayan yeni bir mesul müdürü varsa;
+bu kullanıcı ÜTS’deki firmaya mesul müdür olarak nasıl kayıt ettirilebilir? Ayrıca eski mesul müdürün mesul
+müdürlüğü nasıl sona erdirilir?","Öncelikle firma mesul müdürünün ÇKYS servisinde de mesul müdür olarak tanımlı olması gerekmektedir.
+Bunun için firma yetkililerinin il sağlık müdürlükleri ile görüşerek yeni müdürünü kuruma ekletmeleri
+gerekmektedir
+Sonrasında firmanın yetkili kullanıcı grubuna ait kullanıcılarından herhangi biri, Firma Bilgilerim ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra butonun üzerinde beliren ÇKYS’den
+Güncelle butonuna basar.
+Sistem, ÇKYS servisinde yeni mesul müdür olarak belirlenmiş kullanıcıyı, ÜTS’de firmanın yeni mesul müdürü olarak ekler.
+Sistem, firmanın eski mesul müdürü olarak kayıtlı kullanıcının mesul müdürlüğünü sona erdirir."
+"ÇKYS kaynaklı olmayan bir kamu kurumunun, ÜTS’de kurum yetkilisi olarak kayıtlı olmayan yeni bir kurum
+yetkili varsa; bu kullanıcı ÜTS’deki kuruma kurum yetkilisi olarak nasıl kayıt ettirilebilir? Ayrıca eski kurum yetkilisinin
+kurum yetkililiği nasıl sona erdirilir?","Mevcut kurum yetkililerinden herhangi biri, kurum yetkilisi değişiklik talebini, ÜTS’deki talep sistemi ile TİTCK’ya iletir."
+" Kozmetik türünde bir firma, ÜTS’de Sorumlu Teknik Eleman (STE) görevinde yeni bir kullanıcıyı nasıl ekler?","Firmanın yetkili kullanıcı grubuna ait bir kullanıcısı, ÜTS sistemine giriş yaptıktan sonra ekranın solunda yer
+alan menüden önce Firma menüsüne sonra açılan alt menüden Kozmetik Sorumlu Teknik Eleman Listele
+menüsüne tıklar.
+Açılan ekranda sağ üstte yer alan Sorumlu Teknik Eleman Ekle butonuna basarak Sorumlu Teknik Eleman
+Ekle penceresini açar.
+Açılan penceredeki STE TC Kimlik No alanına, yeni STE olarak ekleyeceği kullanıcının TC kimlik numarasını
+girer ve Getir butonuna basar.
+Ekranda beliren Eczacı Mı sorusunu cevaplar.
+Sorumlu teknik elemana ait diploma, iş sözleşmesi ve işe giriş bildirgesi dosyalarını Dosya Seç butonları ile
+seçer.
+Eğer Eczacı Mı sorusuna Hayır cevabı verirse, Kozmetikte Çalışma Belgesini de ayrıca seçer. Eğer soruya Evet
+cevabı verirse, sisteme yüklediği tüm dokümanların okunabilir olduğunu beyan eden metni onaylar.
+Kaydet butonuna basarak kaydı ekler ve daha sonra kendi e-imzası ile işlemi imzalar.
+Sorumlu Teknik Eleman görevinde eklenen kullanıcı ÜTS Başvuru modülüne giriş yaptıktan sonra ekranın
+solunda yer alan Kozmetik Sorumlu Teknik Eleman Kayıtlarım menüsüne tıklar.
+Listede kendi adına oluşturulmuş Sorumlu Teknik Eleman kayıtlarından STE İmzası Bekliyor durumunda olan
+kaydın başvuru numarasına tıklayarak detayını açar.
+Sorumlu Teknik Eleman Bilgileri penceresindeki STE Olarak İmzala butonuna basar.
+Açılan pencerede birden fazla firmada sorumlu teknik eleman olarak çalıştığı beyanını eğer gerçekten
+çalışıyorsa metni onaylar. Onayladığı takdirde, sorumlu teknik eleman olarak çalıştığı firmalarda ilgili iş
+sözleşmelerinin gerekliliklerini yerine getirdiğini beyan eden metni onaylar.
+İmzala butonuna basarak sorumlu teknik eleman olarak eklenme işlemini imzalayarak onaylar ve işlem
+tamamlanır. Artık ÜTS sistemine STE olarak giriş yapabilir."
+"Kozmetik türünde bir firma, ÜTS’de Sorumlu Teknik Eleman (STE) görevindeki bir kullanıcının sorumlu
+teknik elemanlığını nasıl fesheder?"," Firmanın yetkili kullanıcı grubuna ait bir kullanıcısı, ÜTS sistemine giriş yaptıktan sonra ekranın solunda yer
+alan menüden önce Firma menüsüne sonra açılan alt menüden Kozmetik Sorumlu Teknik Eleman Listele
+menüsüne tıklar.
+Açılan ekrandaki listeden sorumlu teknik eleman kaydını sona erdirmek istediği kaydın başvuru numarası
+üzerine tıklayarak Sorumlu Teknik Eleman Bilgileri penceresini açar.
+Ekranda beliren penceredeki STE Feshi Başlat butonuna basarak Sorumlu Teknik Eleman Feshi penceresini
+açar.
+Bu penceredeki iş haddi sona erdiğini gösteren belge/istifa dilekçesi dosyasını Dosya Seç butonu ile seçer
+ve STE Feshet butonu ile STE fesih işlemini başlatır.
+STE kaydı feshedilme işlemi başlatılan sorumlu teknik eleman görevindeki kullanıcı, ÜTS sistemine giriş
+yaptıktan sonra ekranın solunda yer alan menüden önce Firma menüsüne sonra açılan alt menüden
+Kozmetik Sorumlu Teknik Eleman Listele menüsüne tıklar.
+Açılan penceredeki listeden sorumlu teknik eleman kaydını sona erdirmek istediği kaydın başvuru numarası
+üzerine tıklayarak Sorumlu Teknik Eleman Bilgileri penceresini açar.
+Ekranda beliren penceredeki STE Feshi Tamamla butonuna basarak sorumlu teknik eleman fesih işlemini
+tamamlar. Eğer fesih işlemi belirlenen günler içinde tamamlanmazsa, sistem tarafından fesih işlemi
+otomatik tamamlanır."
+"ÜTS’de Sorumlu Teknik Eleman görevinde kayıtlı olan bir kullanıcı, ÜTS’deki sorumlu teknik elemanlığını
+nasıl fesheder?","STE kaydını feshedecek sorumlu teknik eleman görevindeki kullanıcı, ÜTS sistemine giriş yaptıktan sonra
+ekranın solunda yer alan menüden önce Firma menüsüne sonra açılan alt menüden Kozmetik Sorumlu
+Teknik Eleman Listele menüsüne tıklar.
+Açılan ekrandaki listeden kendi sorumlu teknik eleman kaydının başvuru numarası üzerine tıklayarak
+Sorumlu Teknik Eleman Bilgileri penceresini açar.
+Ekranda beliren penceredeki STE Feshi Başlat butonuna basarak Sorumlu Teknik Eleman Feshi penceresini
+açar.
+Bu penceredeki iş haddi sona erdiğini gösteren belge/istifa dilekçesi dosyasını Dosya Seç butonu ile seçer
+ve STE Feshet butonu ile STE fesih işlemini başlatır.
+Firmanın yetkili kullanıcı grubuna ait bir kullanıcısı, ÜTS sistemine giriş yaptıktan sonra ekranın solunda yer
+alan menüden önce Firma menüsüne sonra açılan alt menüden Kozmetik Sorumlu Teknik Eleman Listele
+menüsüne tıklar.
+Açılan penceredeki listeden sorumlu teknik eleman kaydını sona erdirmek istediği kaydın başvuru numarası
+üzerine tıklayarak Sorumlu Teknik Eleman Bilgileri penceresini açar.
+Ekranda beliren penceredeki STE Feshi Tamamla butonuna basarak sorumlu teknik eleman fesih işlemini
+tamamlar. Eğer fesih işlemi belirlenen günler içinde tamamlanmazsa, sistem tarafından fesih işlemi
+otomatik tamamlanır."
+"ÜTS’de Sorumlu Teknik Eleman görevinde kayıtlı olan bir kullanıcı, ÜTS’deki artık geçerli olmayan veya
+firma yetkililerine erişemediği bir firmadaki sorumlu teknik elemanlığını nasıl fesheder?","STE kaydını feshedecek sorumlu teknik eleman görevindeki kullanıcı, ÜTS sistemine giriş yaptıktan sonra
+ekranın solunda yer alan Firma menü ismine tıklayarak altında beliren başlıklardan Kozmetik Sorumlu Teknik
+Eleman Listele menüsüne tıklar.
+Açılan ekrandaki listeden kendi sorumlu teknik eleman kaydının başvuru numarası üzerine tıklayarak
+Sorumlu Teknik Eleman Bilgileri penceresini açar.
+Ekranda beliren penceredeki STE Feshi Başlat butonuna basarak Sorumlu Teknik Eleman Feshi penceresini
+açar.
+Bu penceredeki iş haddi sona erdiğini gösteren belge/istifa dilekçesi dosyasını Dosya Seç butonu ile seçer
+ve STE Feshet butonu ile STE fesih işlemini başlatır.
+STE fesih işlemini tamamlayacak herhangi bir firma yetkilisine erişilemediğinde, sistem TİTCK tarafından
+belirlenen bir zaman bekledikten sonra (14 gün) fesih işlemini otomatik olarak tamamlar."
+"Kozmetik türünde bir firma, ÜTS’de Sorumlu Teknik Eleman (STE) görevinde olan fakat sorumlu teknik
+elemanlığı artık sona ermiş ve iletişime geçemediği kullanıcının sorumlu teknik elemanlığını nasıl fesheder?","Firmanın yetkili kullanıcı grubuna ait bir kullanıcısı, ÜTS sistemine giriş yaptıktan sonra ekranın solunda yer
+alan menüden önce Firma menüsüne sonra açılan alt menüden Kozmetik Sorumlu Teknik Eleman Listele
+menüsüne tıklar.
+Açılan ekrandaki listeden sorumlu teknik eleman kaydını sona erdirmek istediği kaydın başvuru numarası
+üzerine tıklayarak Sorumlu Teknik Eleman Bilgileri penceresini açar.
+Ekranda beliren penceredeki STE Feshi Başlat butonuna basarak Sorumlu Teknik Eleman Feshi penceresini
+açar.
+Bu penceredeki iş haddi sona erdiğini gösteren belge/istifa dilekçesi dosyasını Dosya Seç butonu ile seçer
+ve STE Feshet butonu ile STE fesih işlemini başlatır.
+STE fesih işlemini tamamlayacak sorumlu teknik eleman görevindeki kullanıcıya erişilemediğinde, sistem
+TİTCK tarafından belirlenen bir zaman bekledikten sonra (14 gün) fesih işlemini otomatik olarak tamamlar."
+" ÜTS’de Sorumlu Teknik Eleman görevinde kayıtlı olan bir kullanıcı, fesih işlemini kendisinin başlattığı ama
+feshi tamamlanmamış durumda olan ÜTS’deki sorumlu teknik elemanlığının fesih işlemini nasıl geri alır?","Fesih işlemini kendisinin başlatmış olduğu sorumlu teknik eleman görevindeki kullanıcı, ÜTS sistemine giriş
+yaptıktan sonra ekranın solunda yer alan Firma menü ismine tıklayarak altında beliren başlıklardan Kozmetik
+Sorumlu Teknik Eleman Listele menüsüne tıklar.
+Açılan ekrandaki listeden kendi sorumlu teknik eleman kaydının başvuru numarası üzerine tıklayarak
+Sorumlu Teknik Eleman Bilgileri penceresini açar.
+Ekranda beliren penceredeki Feshi Geri Al butonuna basarak fesih işlemini geri alır ve fesih işlemi hiç
+başlatılmamış gibi olur."
+"ÜTS’de firmanın yetkili kullanıcılarından biri, fesih işlemini kendisinin başlattığı fakat feshi
+tamamlanmamış durumda olan sorumlu teknik eleman kaydının fesih işlemini nasıl geri alır?","Firmanın yetkili kullanıcı grubuna ait bir kullanıcısı, ÜTS sistemine giriş yaptıktan sonra ekranın solunda yer
+alan menüden önce Firma menüsüne sonra açılan alt menüden Kozmetik Sorumlu Teknik Eleman Listele
+menüsüne tıklar.
+Açılan ekrandaki listeden kendi sorumlu teknik eleman kaydının başvuru numarası üzerine tıklayarak
+Sorumlu Teknik Eleman Bilgileri penceresini açar.
+Ekranda beliren penceredeki Feshi Geri Al butonuna basarak fesih işlemini geri alır ve fesih işlemi hiç
+başlatılmamış gibi olur."
+ÜTS’de kayıtlı olan firma bilgileri nasıl görüntülenir?,"ÜTS’de kayıtlı olan bir kullanıcı sisteme giriş yaptıktan sonra ekranın sağ üstünde yer alan kendi ismine tıklar.
+İsme tıklanınca açılan menüden Firma Bilgilerim butonuna tıklar.
+Açılan Firma Detayı penceresindeki Firma Bilgileri sekmesinde firmasına ait tüm bilgileri görüntüler."
+"ÜTS’de kayıtlı olan firma bilgilerine ait yapılan tüm güncellemeler veya firmanın geçmiş zamanlı bilgileri
+nasıl görüntülenir?","ÜTS’de kayıtlı olan bir kullanıcı sisteme giriş yaptıktan sonra ekranın sağ üstünde yer alan kendi ismine tıklar.
+İsme tıklanınca açılan menüden Firma Bilgilerim butonuna tıklar.
+Açılan Firma Detayı penceresindeki Geçmiş Bilgileri sekmesinde firmasına ait tüm güncellemeleri ve geçmiş
+zamanlı bilgileri görüntüler."
+" Bir Kozmetik firması, ÜTS’deki faaliyet alanını nasıl günceller?","Kozmetik firmasının yetkili kullanıcı grubuna ait kullanıcılarından biri, Firma Bilgilerim (bknz. Soru B1-1)
+ekranındaki Yönetim İşlemleri butonuna bastıktan sonra butonun üzerinde beliren Faaliyet Alanı Güncelle
+butonuna basar.
+Ekranda beliren Kurum Faaliyet Alanı Güncelle penceresindeki Faaliyet Alanı alanında firmanın güncel
+faaliyet alanlarını seçerek Kaydet butonuna basar ve firmanın faaliyet alanını günceller."
+"Bir Kozmetik veya Tıbbi Cihaz firması, ÜTS’de aktif durumda olan faaliyetini nasıl durdurur ve kendisini
+nasıl pasifleştirir?","Firmanın yetkili kullanıcılarından biri, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Yönetim İşlemleri
+butonuna bastıktan sonra butonun üzerinde beliren Faaliyet Durdur butonuna basar.
+Sistem işlemi yapması durumunda firmaya ait kayıtlı ve aktif ürünlerin pasif duruma geçirileceğini ve
+piyasaya arz edilemez duruma getirileceklerini bildiren onay mesajını görüntüler.
+Yetkili kullanıcı onay mesajını onaylar ve firmasının faaliyetini durdurur.
+Sistem firmanın durumunu Pasif durumuna geçirir ve işlemini yapan kullanıcıyı yetkilerini güncelleyebilmek
+için sistemden atarak giriş sayfasına yönlendirir.
+Not: Yetkili kullanıcı tekrar giriş yapmayı denediğinde, firmanın durumu Pasif durumda olduğu için ÜTS
+sistemine yalnızca okuma yetkilileriyle giriş yapar ve sistemde yalnızca sorgulama ve görüntüleme
+işlemlerini yapabilir. Tek istisna olarak firmasının faaliyetini tekrar başlatmak isteyebileceği için ek olarak
+firma faaliyetini tekrar başlatma işlemini de yapabilir."
+"Bir Kozmetik veya Tıbbi Cihaz firması, ÜTS’de durdurulmuş durumda olan faaliyetini nasıl yeniden başlatır
+ve kendisini nasıl aktifleştirir?","Firmanın yetkili kullanıcılarından biri, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Yönetim İşlemleri
+butonuna bastıktan sonra butonun üzerinde beliren Faaliyeti Başlat butonuna basar.
+Sistem firmanın durumunu Aktif durumuna geçirir ve işlemini yapan kullanıcıyı yetkilerini güncelleyebilmek
+için sistemden atarak giriş sayfasına yönlendirir.
+Not: Firmalar ÜTS’deki faaliyetlerini yalnızca kendileri durdurduysa tekrar başlatılabilir. Yani TİTCK
+tarafından faaliyeti durdurulan veya pasifleştirilen firmaların faaliyetleri, yalnızca TİTCK tarafından
+başlatılabilir, firmalar tarafından tekrar başlatılamaz."
+"Önceden TİTUBB’da kaydı bulunan MERSİS/VEDOP/ESY kaynaklı bir Tıbbi Cihaz firması, ÜTS’ye firma
+başvurusu yaparken TİTUBB Kaydı Var Mı sorusuna yanlışlıkla Hayır cevabı verdiyse, ÜTS’deki firma numarasını eski
+TİTUBB numarası olarak nasıl günceller?","Tıbbi Cihaz firmasının yetkili kullanıcı grubuna ait kullanıcılarından biri, Firma Bilgilerim (bknz. Soru B1-1)
+ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra butonun üzerinde beliren TİTUBB Firma No
+Güncelle butonuna basar.
+Ekranda beliren TİTUBB Firma Numarası Güncelle penceresindeki TİTUBB Firma No alanına TİTUBB
+sistemindeki firma numarasını girer ve TİTUBB’dan Getir butonuna basarak girmiş olduğu TİTUBB firma
+numarasına ait firma bilgilerini TİTUBB servisinden getirir.
+Son olarak Güncelle butonuna basarak ÜTS’deki firma kaydına ait firma numarasını günceller.
+Not: Eğer firma, ÜTS’de verilen firma numarası ile tekil ürün bildirimi (üretim, ithalat, vb.) yaptıysa; bu
+güncelleme işlemi sonrası ÜTS tarafından başvuru sonrası firmaya atanan firma numarası ile yapılan tekil
+ürün bildirimleri, firmanın eski TİTUBB firma numarası (yani TİTUBB numarası güncellemesi sonrası ÜTS’deki
+firmanın güncel firma numarası) ile yapılmış olacak şekilde sistem tarafından otomatik olarak güncellenir."
+"MERSİS kaynaklı bir kozmetik veya tıbbi cihaz firması, firma MERSİS durumunu, vergi dairesini, firma e-
+mail adresini, firma telefon numarasını veya firma faks numarasını nasıl günceller?","Öncelikle firma yetkilileri, il ticaret sicil müdürlükleriyle görüşerek MERSİS servisindeki firmalarına ait ilgili
+bilgileri güncelletmeleri gerekmektedir.
+Sonrasında Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra
+butonun üzerinde beliren MERSİS’ten Güncelle butonuna basarak MERSİS servisinde güncellenen verilerin,
+ÜTS’deki firma bilgilerine de yansıması sağlanır.
+Ayrıca sistem periyodik olarak MERSİS’ten güncel verileri çekerek otomatik olarak da güncelleme
+yapmaktadır."
+"MERSİS kaynaklı bir firmanın, MERSİS servisindeki kaydı artık geçerli değilse veya MERSİS’teki kaydını
+devam ettirmek istemiyorsa veya ilgili MERSİS numarasını başka bir firmada kullanmak istiyorsa, firma bilgilerini
+VEDOP kaynaklı olacak şekilde nasıl dönüştürebilir?","Firmanın yetkili kullanıcılarından herhangi biri, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem
+İşlemleri butonuna bastıktan sonra butonun üzerinde beliren VEDOP’a Dönüştür butonuna basarak firma
+bilgilerini VEDOP kaynaklı olacak şekilde dönüştürür.
+Sistem firma bilgilerini (VEDOP durumu ve vergi dairesi) VEDOP’tan çekerek ÜTS'de günceller.
+Ayrıca firma bir Kozmetik firması ise veya ÇKYS ruhsatı olmayan bir Tıbbi Cihaz firması ise, sistem VEDOP’tan
+ayrıca firma unvanı ve firma adresi bilgilerini çekerek ÜTS’de günceller."
+"MERSİS kaynaklı bir firmanın, ÜTS’de merkez ve şube bilgisi kayıtlıysa ve merkez kaydı artık geçerli olmayıp
+şubeyi merkeze dönüştürmek istiyorsa, ne yapmalıdır?","Merkez firmanın yetkili kullanıcılarından herhangi biri, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki
+Yönetim İşlemleri butonu grubu altındaki Faaliyeti Durdur butonuna basarak merkez kaydının ÜTS’deki
+faaliyetini durdurur.
+Merkez firmanın yetkili kullanıcılarından herhangi biri, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış
+Sistem İşlemleri butonuna bastıktan sonra butonun üzerinde beliren VEDOP’a Dönüştür butonuna basarak
+faaliyetini durdurduğu firmasının firma bilgilerini VEDOP kaynaklı olacak şekilde dönüştürür.
+Sistem firma bilgilerini (VEDOP durumu ve vergi dairesi) VEDOP’tan çekerek ÜTS'de günceller.
+Ayrıca firma bir Kozmetik firması ise veya ÇKYS ruhsatı olmayan bir Tıbbi Cihaz firması ise, sistem VEDOP’tan
+ayrıca firma unvanı ve firma adresi bilgilerini çekerek ÜTS’de günceller.
+Sonrasında Şube firmanın ÜTS’deki yetkili kullanıcılarından bi"
+"MERSİS kaynaklı bir kozmetik firma, firma vergi numarasını, firma unvanını veya firma adresini nasıl
+günceller?","Öncelikle firma yetkilileri, il ticaret sicil müdürlükleriyle görüşerek MERSİS servisindeki firmalarına ait ilgili
+bilgileri güncelletmeleri gerekmektedir.
+Daha sonra Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra
+butonun üzerinde beliren MERSİS’ten Güncelle butonuna basarak MERSİS servisinde güncellenen verilerin,
+ÜTS’deki firma bilgilerine de yansıması sağlanır.
+Ayrıca sistem periyodik olarak MERSİS’ten güncel verileri çekerek otomatik olarak da güncelleme
+yapmaktadır."
+"MERSİS kaynaklı bir Kozmetik firmanın, MERSİS servisindeki MERSİS numarası değiştiyse, ÜTS’deki
+firmasına ait MERSİS numarasını nasıl günceller?","Firma yetkililerinden biri, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem İşlemleri butonuna
+bastıktan sonra butonun üzerinde beliren MERSİS Numarası Güncelle butonuna basarak MERSİS Numarası
+Güncelle penceresini açar.
+Firma MERSİS Bilgileri alanındaki MERSİS numarasını değiştirmek istiyorum seçeneğini tıklar.
+Ekranda beliren Yeni MERSİS No alanına güncel MERSİS numarasını girer ve MERSİS’ten Getir butonuna
+basarak girmiş olduğu MERSİS numarasına ait firma bilgilerini MERSİS’ten getirir.
+Son olarak Güncelle butonuna basarak firmasının MERSİS numarasını günceller.
+Sistem firma bilgilerini güncel MERSİS numarasına ait MERSİS servisindeki bilgiler ile günceller. Ayrıca
+firmada İmza Yetkilisi görevinde çalışıp güncel MERSİS numarasına ait MERSİS servisindeki firmanın güncel
+imza yetkilisi listesinden olmayan kullanıcı hesaplarını otomatik olarak pasifleştirir."
+"ÇKYS ruhsatı olmayan MERSİS kaynaklı bir tıbbi cihaz firması, firma vergi numarası, firma unvanını veya
+firma adresini nasıl günceller?","Öncelikle firma yetkilileri, il ticaret sicil müdürlükleriyle görüşerek MERSİS servisindeki firmalarına ait ilgili
+bilgileri güncelletmeleri gerekmektedir.
+Daha sonra Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra
+butonun üzerinde beliren MERSİS’ten Güncelle butonuna basarak MERSİS servisinde güncellenen verilerin,
+ÜTS’deki firma bilgilerine de yansıması sağlanır.
+Ayrıca sistem periyodik olarak MERSİS’ten güncel verileri çekerek otomatik olarak da güncelleme
+yapmaktadır."
+"ÇKYS ruhsatı olmayan MERSİS kaynaklı Üretici/İthalatçı/Bayi/İhracatçı faaliyet alanlı bir tıbbi cihaz firması
+ÇKYS’de ruhsatlı duruma gelirse, ÜTS’deki firmasına ÇKYS ruhsat bilgisini nasıl ekler?","Firma yetkilileri, eğer bir ruhsata sahip değillerse il sağlık müdürlükleriyle görüşerek firmalarını ÇKYS’de
+ruhsatlı duruma getirmeleri gerekmektedir.
+Firma yetkililerinden biri veya firmanın ÇKYS’deki mesul müdürü, Firma Bilgilerim (bknz. Soru B1-1)
+ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra beliren MERSİS/ÇKYS Numarası Güncelle
+butonuna basarak MERSİS/ÇKYS Numarası Güncelle penceresini açar.
+Firma ÇKYS Bilgileri alanındaki ÇKYS ruhsatı var mı sorusuna Evet şeklinde cevap verdikten sonra ekranda
+beliren Yeni ÇKYS No alanına ÇKYS ruhsat numarasını girip ÇKYS’den Getir butonuna basarak girmiş olduğu
+ÇKYS numarasına ait firma bilgilerini ÇKYS servisinden getirir.
+Son olarak Güncelle butonuna basarak firmasına ÇKYS ruhsat bilgisini ekler.
+Sistem ÇKYS’deki mesul müdür kullanıcısını, ÜTS’de Mesul Müdür göreviyle firmaya otomatik olarak ekler."
+"ÇKYS ruhsatı olmayan MERSİS kaynaklı bir Tıbbi Cihaz firmasının, MERSİS servisindeki MERSİS numarası
+değiştiyse, ÜTS’deki firmasına ait MERSİS numarasını nasıl günceller?","Firma yetkililerinden biri, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem İşlemleri butonuna
+bastıktan sonra butonun üzerinde beliren MERSİS/ÇKYS Numarası Güncelle butonuna basarak MERSİS/ÇKYS
+Numarası Güncelle penceresini açar.
+Firma MERSİS Bilgileri alanındaki MERSİS numarasını değiştirmek istiyorum seçeneğini tıklar.
+Ekranda beliren Yeni MERSİS No alanına güncel MERSİS numarasını girer ve MERSİS’ten Getir butonuna
+basarak girmiş olduğu MERSİS numarasına ait firma bilgilerini MERSİS’ten getirir.
+Son olarak Güncelle butonuna basarak firmasının MERSİS numarasını günceller.
+Sistem firma bilgilerini güncel MERSİS numarasına ait MERSİS servisindeki bilgiler ile günceller. Ayrıca
+firmada İmza Yetkilisi görevinde çalışıp güncel MERSİS numarasına ait MERSİS’te firmanın güncel imza
+yetkilisi listesinden olmayan kullanıcı hesaplarını otomatik olarak pasifleştirir.
+Not: Eğer firma aynı zamanda ÇKYS’de ruhsatlı duruma geçtiyse, MERSİS numarası güncelleme ekranında
+firmasına ÇKYS ruhsatı da ekler"
+"ÇKYS ruhsatı olan MERSİS kaynaklı bir tıbbi cihaz firması, firma vergi numarası, firma unvanını veya firma
+adresini nasıl günceller?","Öncelikle MERSİS kaynaklı bir firmanın ÇKYS ruhsatı varsa, firma vergi numarası, firma unvanı ve firma adresi
+bilgileri MERSİS yerine ÇKYS servisinden çekilmektedir.
+Firma yetkilileri, il sağlık müdürlükleriyle görüşerek ÇKYS servisindeki firmalarına ait ilgili bilgileri
+güncelletmeleri gerekmektedir.
+Daha sonra Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra
+butonun üzerinde beliren ÇKYS’den Güncelle butonuna basarak ÇKYS servisinde güncellenen verilerin,
+ÜTS’deki firma bilgilerine de yansıması sağlanır.
+Ayrıca sistem periyodik olarak ÇKYS’den güncel verileri çekerek otomatik olarak da güncelleme
+yapmaktadır."
+"ÇKYS ruhsatı olan MERSİS kaynaklı Üretici/İthalatçı/Bayi/İhracatçı faaliyet alanlı bir tıbbi cihaz firmasının
+ÇKYS ruhsatı artık geçerli değilse, ÜTS’deki ÇKYS ruhsat bilgisini nasıl kaldırır?","Firma yetkilileri, eğer mevcut ruhsatları aktif ise il sağlık müdürlükleriyle görüşerek ÇKYS’deki firmalarına ait
+ruhsatın durumunu pasif olarak güncelletmeleri gerekmektedir.
+Firma yetkililerinden biri veya firmanın mesul müdürü, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış
+Sistem İşlemleri butonuna bastıktan sonra butonun üzerinde beliren MERSİS/ÇKYS Numarası Güncelle
+butonuna basarak MERSİS/ÇKYS Numarası Güncelle penceresini açar.
+Firma ÇKYS Bilgileri alanındaki ÇKYS ruhsatı var mı sorusuna Hayır şeklinde cevap verir ve Güncelle butonuna
+basarak firmadaki ÇKYS ruhsat bilgisini kaldırır.
+Sistem mesul müdür kullanıcısının firmadaki kullanıcı hesabını otomatik olarak pasifleştirir.
+Not: ÇKYS ruhsatı olmayan firmalar yalnızca Tıbbi Cihaz Satış, Reklam ve Tanıtım Yönetmeliği Ek-3'de
+belirtilen cihazlara dair ürün kaydı ve bayilik işlemlerini gerçekleştirebilecektir."
+"ÇKYS ruhsatı olan MERSİS kaynaklı bir firmanın, ÇKYS servisindeki ÇKYS numarası değiştiyse, ÜTS’deki
+firmasına ait ÇKYS numarasını nasıl günceller?","Firma yetkililerinden biri veya firmanın mesul müdürü, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış
+Sistem İşlemleri butonuna bastıktan sonra butonun üzerinde beliren MERSİS/ÇKYS Numarası Güncelle
+butonuna basarak MERSİS/ÇKYS Numarası Güncelle penceresini açar.
+Firma ÇKYS Bilgileri alanındaki ÇKYS numarasını değiştirmek istiyorum seçeneğini tıklar.
+Ekranda beliren Yeni ÇKYS No alanına güncel ÇKYS numarasını girer ve ÇKYS’den Getir butonuna basarak
+girmiş olduğu ÇKYS numarasına ait firma bilgilerini ÇKYS servisinden getirir.
+Son olarak Güncelle butonuna basarak firmasının ÇKYS numarasını günceller.
+Sistem firma ÇKYS bilgilerini güncel ÇKYS numarasına ait ÇKYS servisindeki bilgiler ile günceller. Ayrıca
+firmada Mesul Müdür görevinde çalışan kullanıcı ÇKYS’de firmanın güncel mesul müdürü değilse, sistem
+mesul müdür görevindeki kullanıcının kullanıcı hesabını otomatik olarak pasifleştirir ve ÇKYS’deki güncel
+mesul müdürü firmaya Mesul Müdür görevinde bir kullanıcı olarak ekler."
+"ÇKYS ruhsatı olan MERSİS kaynaklı bir Tıbbi Cihaz firmasının, MERSİS servisindeki MERSİS numarası
+değiştiyse, ÜTS’deki firmasına ait MERSİS numarasını nasıl günceller?","Firma yetkililerinden biri veya firmanın mesul müdürü, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış
+Sistem İşlemleri butonuna bastıktan sonra butonun üzerinde beliren MERSİS/ÇKYS Numarası Güncelle
+butonuna basarak MERSİS/ÇKYS Numarası Güncelle penceresini açar.
+Firma MERSİS Bilgileri alanındaki MERSİS numarasını değiştirmek istiyorum seçeneğini tıklar.
+Ekranda beliren Yeni MERSİS No alanına güncel MERSİS numarasını girer ve MERSİS’ten Getir butonuna
+basarak girmiş olduğu MERSİS numarasına ait firma bilgilerini MERSİS’ten getirir.
+Son olarak Güncelle butonuna basarak firmasının MERSİS numarasını günceller.
+Sistem firma bilgilerini güncel MERSİS numarasına ait MERSİS servisindeki bilgiler ile günceller. Ayrıca
+firmada İmza Yetkilisi görevinde çalışıp güncel MERSİS numarasına ait MERSİS’te firmanın güncel imza
+yetkilisi listesinden olmayan kullanıcı hesaplarını otomatik olarak pasifleştirir.
+Not: Eğer firma ÇKYS’deki ruhsatı artık geçerli değilse, MERSİS numarası güncelleme ekranında firmasına ait
+ÇKYS ruhsatını da kaldırır. (bknz. Soru B5-2)
+Not: Eğer firma ÇKYS’deki ruhsat numarası değiştiyse, MERSİS numarası güncelleme ekranında firmasına ait
+ÇKYS ruhsat numarasını da günceller."
+"ÇKYS ruhsatı olan MERSİS kaynaklı bir Tıbbi Cihaz firması, ÇKYS ruhsatının faal olmaması sebebi ile ÜTS’de
+pasif duruma düştüyse tekrar nasıl aktif hale gelebilir?"," Öncelikle firmanın tekrar aktif hale gelebilmesi için ÇKYS ruhsatının faal hale gelmesi gerekmektedir. Bunun
+için firma yetkilileri;
+Ya İl/ilçe sağlık müdürlükleriyle görüşerek firmalarının ÇKYS ruhsatını faal hale duruma getirebilir.
+Ya da yeni bir ÇKYS ruhsatları var ise bunu firmanın ÜTS kaydına eklemeleri gerekmektedir. 
+ÇKYS Servisinde faal olmasına rağmen ÜTS’de firma kaydı henüz faal hale gelmedi ise firma ÇKYS bilgilerini
+servisten günceller. (Bknz Soru B5-1)
+Eğer firmanın MERSIS durumu da faal değil ise, firma ÇKYS’de faal hale gelse bile ÜTS’de aktif duruma
+gelmeyecektir."
+"VEDOP kaynaklı bir firma, firma VEDOP durumunu veya vergi dairesini nasıl günceller?","Öncelikle firma yetkilileri, il vergi daireleriyle görüşerek VEDOP servisindeki firmalarına ait ilgili bilgileri
+güncelletmeleri gerekmektedir.
+Daha sonra Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra
+butonun üzerinde beliren VEDOP’tan Güncelle butonuna basarak VEDOP servisinde güncellenen verilerin,
+ÜTS’deki firma bilgilerine de yansıması sağlanır.
+Ayrıca sistem periyodik olarak VEDOP’tan güncel verileri çekerek otomatik olarak da güncelleme
+yapmaktadır."
+"VEDOP kaynaklı bir Kozmetik/Tıbbi Cihaz firması, MERSİS servisine kayıt yaptırdıysa, firma bilgilerini
+MERSİS kaynaklı olacak şekilde nasıl dönüştürebilir?","Firmanın yetkili kullanıcılarından herhangi biri, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem
+İşlemleri butonuna bastıktan sonra butonun üzerinde beliren MERSİS’e Dönüştür butonuna basarak VEDOP
+Firmayı MERSİS’e Dönüştür penceresini açar.
+Yeni MERSİS No alanına firmanın yeni almış olduğu MERSİS numarasını girer ve MERSİS’ten Getir butonuna
+basarak girmiş olduğu MERSİS numarasına ait firma bilgilerini MERSİS’ten getirir.
+MERSİS’e Dönüştür butonuna basarak firma bilgilerini MERSİS kaynaklı olacak şekilde dönüştürür.
+Sistem firma bilgilerini (firma unvanı, firma MERSİS durumu, vergi dairesi, firma adresi, firma e-mail adresi,
+firma telefon numarası ve firma faks numarası) MERSİS’ten çekerek ÜTS'de günceller."
+"VEDOP kaynaklı bir Kozmetik firma, vergi numarasını nasıl değiştirebilir?","VEDOP kaynaklı firmanın mevcut imza yetkililerinden herhangi biri, vergi numarası değişiklik talebini,
+ÜTS’deki talep sistemi (bknz. Soru A1-11) ile TİTCK’ya iletir.
+Ayrıca vergi dairesinden alınmış ve vergi numarasının değiştiğine kanıt olacak belgenin orijinal halini veya
+noter onaylı ıslak imzalı halini de talep sistemi ile TİTCK’ya gönderir."
+"VEDOP kaynaklı bir Kozmetik firma, firma unvanını veya firma adresini nasıl günceller?","Öncelikle firma yetkilileri, il vergi daireleriyle görüşerek VEDOP servisindeki firmalarına ait ilgili bilgileri
+güncelletmeleri gerekmektedir.
+Daha sonra Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra
+butonun üzerinde beliren VEDOP’tan Güncelle butonuna basarak VEDOP servisinde güncellenen verilerin,
+ÜTS’deki firma bilgilerine de yansıması sağlanır.
+Ayrıca sistem periyodik olarak VEDOP’tan güncel verileri çekerek otomatik olarak da güncelleme
+yapmaktadır."
+"VEDOP kaynaklı bir Kozmetik firma, firma e-mail adresi, firma telefonu ve firma faks numarasını nasıl
+günceller?","Firmanın yetkili kullanıcı grubuna ait kullanıcılarından herhangi biri, Firma Bilgilerim (bknz. Soru B1-1)
+ekranındaki Yönetim İşlemleri butonuna bastıktan sonra butonun üzerinde beliren İletişim Bilgilerini
+Güncelle butonuna basarak Firma İletişim Bilgilerini Güncelle penceresini açar.
+E-mail adresini güncelleyecekse, yeni e-mail adresini girer ve Doğrulama Kodu Gönder butonuna basar.
+(Not: Bu butona 1 kere basınız. Çünkü bu butona her basışınızda, mail adresinize yeni bir geçerli doğrulama
+kodu gönderilecek ve önceki gönderilen doğrulama kodları geçersiz sayılacaktır. Ayrıca mail sunucusundaki
+yoğunluktan ötürü doğrulama kodu gönderme işleminde gecikmeler yaşanabileceğini göz önünde
+bulundurunuz.)
+Ekranda beliren alana, girmiş olduğu e-mail adresine gelen doğrulama kodunu girer.
+Ayrıca eğer telefon numarasını güncelleyecekse, güncel telefon numarasını formata uygun bir şekilde girer.
+Ayrıca ÜTS’deki ilgili bildirimleri e-posta olarak da almak istiyorsa, E-posta Tercihi alanındaki kutucuğu
+tıklayarak seçerek Güncelle butonuna basarak iletişim bilgilerini günceller."
+"ÇKYS ruhsatı olmayan VEDOP kaynaklı bir tıbbi cihaz firması, firma unvanını veya firma adresini nasıl
+günceller?","Öncelikle firma yetkilileri, il vergi daireleriyle görüşerek VEDOP servisindeki firmalarına ait ilgili bilgileri
+güncelletmeleri gerekmektedir.
+Daha sonra Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra
+butonun üzerinde beliren VEDOP’tan Güncelle butonuna basarak VEDOP servisinde güncellenen verilerin,
+ÜTS’deki firma bilgilerine de yansıması sağlanır.
+Ayrıca sistem periyodik olarak VEDOP’tan güncel verileri çekerek otomatik olarak da güncelleme
+yapmaktadır."
+"ÇKYS ruhsatı olmayan VEDOP kaynaklı Üretici/İthalatçı/Bayi/İhracatçı faaliyet alanlı bir tıbbi cihaz firması
+ÇKYS’de ruhsatlı duruma gelirse, ÜTS’deki firmasına ÇKYS ruhsat bilgisini nasıl ekler?","Firma yetkilileri, il sağlık müdürlükleriyle görüşerek firmalarını ÇKYS’de ruhsatlı duruma getirmeleri
+gerekmektedir.
+Firma yetkililerinden biri veya firmanın mesul müdürü, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış
+Sistem İşlemleri butonuna bastıktan sonra butonun üzerinde beliren ÇKYS Numarası Güncelle butonuna
+basarak ÇKYS Numarası Güncelle penceresini açar.
+Firma ÇKYS Bilgileri alanındaki ÇKYS ruhsatı var mı sorusuna Evet şeklinde cevap verdikten sonra ekranda
+beliren Yeni ÇKYS No alanına ÇKYS ruhsat numarasını girip ÇKYS’den Getir butonuna basarak girmiş olduğu
+ÇKYS numarasına ait firma bilgilerini ÇKYS servisinden getirir.
+Son olarak Güncelle butonuna basarak firmasına ÇKYS ruhsat bilgisini ekler ve ÇKYS’deki mesul müdür
+kullanıcısını, ÜTS’de Mesul Müdür göreviyle firmaya ekler."
+"ÇKYS ruhsatı olmayan VEDOP kaynaklı Üretici/İthalatçı/Bayi/İhracatçı faaliyet alanlı bir tıbbi cihaz firması
+vergi numarasını nasıl değiştirebilir?","VEDOP kaynaklı firmanın mevcut imza yetkililerinden herhangi biri, vergi numarası değişiklik talebini,
+ÜTS’deki talep sistemi ile TİTCK’ya iletir.
+Ayrıca vergi dairesinden alınmış ve vergi numarasının değiştiğine kanıt olacak belgenin orijinal halini veya
+noter onaylı ıslak imzalı halini de talep sistemi ile TİTCK’ya gönderir."
+"ÇKYS ruhsatı olan VEDOP kaynaklı bir tıbbi cihaz firması, firma vergi numarasını, firma unvanını veya firma
+adresini nasıl günceller?","Öncelikle VEDOP kaynaklı bir firmanın ÇKYS ruhsatı varsa, firma vergi numarası, firma unvanı ve firma adresi
+bilgileri VEDOP yerine ÇKYS servisinden çekilmektedir.
+Firma yetkilileri, il sağlık müdürlükleriyle görüşerek ÇKYS servisindeki firmalarına ait ilgili bilgileri
+güncelletmeleri gerekmektedir.
+Daha sonra Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra
+butonun üzerinde beliren ÇKYS’den Güncelle butonuna basarak ÇKYS servisinde güncellenen verilerin,
+ÜTS’deki firma bilgilerine de yansıması sağlanır.
+Ayrıca sistem periyodik olarak ÇKYS’den güncel verileri çekerek otomatik olarak da güncelleme
+yapmaktadır."
+"ÇKYS ruhsatı olan VEDOP kaynaklı Üretici/İthalatçı/Bayi/İhracatçı faaliyet alanlı bir tıbbi cihaz firmasının
+ÇKYS ruhsatı artık geçerli değilse, ÜTS’deki ÇKYS ruhsat bilgisini nasıl kaldırır?","Firma yetkilileri, il sağlık müdürlükleriyle görüşerek ÇKYS servisindeki firmalarına ait ruhsatın durumunu
+pasif olarak güncelletmeleri gerekmektedir.
+Firma yetkililerinden biri veya firmanın mesul müdürü, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış
+Sistem İşlemleri butonuna bastıktan sonra butonun üzerinde beliren ÇKYS Numarası Güncelle butonuna
+basarak ÇKYS Numarası Güncelle penceresini açar.
+Firma ÇKYS Bilgileri alanındaki ÇKYS ruhsatı var mı sorusuna Hayır şeklinde cevap verir ve Güncelle butonuna
+basarak firmadaki ÇKYS ruhsat bilgisini kaldırır.
+Sistem mesul müdür kullanıcısının firmadaki kullanıcı hesabını otomatik olarak pasifleştirir.
+Not: ÇKYS ruhsatı olmayan firmalar yalnızca Tıbbi Cihaz Satış, Reklam ve Tanıtım Yönetmeliği Ek-3'de
+belirtilen cihazlara dair ürün kaydı ve bayilik işlemlerini gerçekleştirebilecektir."
+"ÇKYS ruhsatı olan VEDOP kaynaklı bir firmanın, ÇKYS servisindeki ÇKYS numarası değiştiyse, ÜTS’deki
+firmasına ait ÇKYS numarasını nasıl günceller?","Firma yetkililerinden biri veya firmanın mesul müdürü, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış
+Sistem İşlemleri butonuna bastıktan sonra butonun üzerinde beliren ÇKYS Numarası Güncelle butonuna
+basarak ÇKYS Numarası Güncelle penceresini açar.
+Firma ÇKYS Bilgileri alanındaki ÇKYS numarasını değiştirmek istiyorum seçeneğini tıklar.
+Ekranda beliren Yeni ÇKYS No alanına güncel ÇKYS numarasını girer ve ÇKYS’den Getir butonuna basarak
+girmiş olduğu ÇKYS numarasına ait firma bilgilerini ÇKYS servisinden getirir.
+Son olarak Güncelle butonuna basarak firmasının ÇKYS numarasını günceller.
+Sistem firma ÇKYS bilgilerini güncel ÇKYS numarasına ait ÇKYS servisindeki bilgiler ile günceller. Ayrıca
+firmada Mesul Müdür görevinde çalışan kullanıcı ÇKYS’de firmanın güncel mesul müdürü değilse, sistem
+mevcut mesul müdür kullanıcısının kullanıcı hesabını otomatik olarak pasifleştirir ve ÇKYS’deki güncel mesul
+müdürü firmaya Mesul Müdür görevinde bir kullanıcı olarak ekler."
+"ÇKYS ruhsatı olan VEDOP kaynaklı bir Tıbbi Cihaz firması, ÇKYS ruhsatının faal olmaması sebebi ile ÜTS’de
+pasif duruma düştüyse tekrar nasıl aktif hale gelebilir?","Öncelikle firmanın tekrar aktif hale gelebilmesi için ÇKYS ruhsatının faal hale gelmesi gerekmektedir. Bunun
+için firma yetkilileri;
+Ya İl/ilçe sağlık müdürlükleriyle görüşerek firmalarının ÇKYS ruhsatını faal hale duruma getirebilir.
+Ya da yeni bir ÇKYS ruhsatları var ise bunu firmanın ÜTS kaydına eklemeleri gerekmektedir. (bknz
+Soru B9-3)
+ÇKYS Servisinde faal olmasına rağmen ÜTS’de firma kaydı henüz faal hale gelmedi ise firma ÇKYS bilgilerini
+servisten günceller. 
+Eğer firmanın VEDOP durumu da faal değil ise, firma ÇKYS’de faal hale gelse bile ÜTS’de aktif duruma
+gelmeyecektir."
+"ÇKYS kaynaklı bir kamu kurumu, kurum unvanını, kurum adresini, kurum telefon numarasını, kurum faks
+numarasını, kurum e-mail adresini, kurum ÇKYS durumunu, kurum ÇKYS telefon numarasını, kurum ÇKYS faks
+numarasını, kurum ÇKYS e-mail adresini nasıl günceller?","Kurum yetkilileri, il sağlık müdürlükleriyle görüşerek ÇKYS servisindeki firmalarına ait ilgili bilgileri
+güncelletmeleri gerekmektedir.
+Daha sonra Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra
+butonun üzerinde beliren ÇKYS’den Güncelle butonuna basarak ÇKYS servisinde güncellenen verilerin,
+ÜTS’deki firma bilgilerine de yansıması sağlanır.
+Ayrıca sistem periyodik olarak ÇKYS’den güncel verileri çekerek otomatik olarak da güncelleme
+yapmaktadır.
+Not: ÇKYS kaynaklı kamu kurumlarının kurum e-mail adresi, kurum telefon numarası ve kurum faks
+numarası ÇKYS’den çekildiği için kurum ÇKYS e-mail adresi, kurum ÇKYS telefon numarası ve kurum ÇKYS
+faks numarası ile aynı olacaktır."
+"Tıbbi Hizmet Sağlayıcısı faaliyet alanına sahip olan bir firma, hizmet alanlarını nasıl güncelleyebilir,
+mevcut hizmet alanlarını nasıl kaldırabilir, yeni hizmet alanlarını nasıl ekleyebilir?","Firma yetkilisi, Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Yönetim İşlemleri butonuna bastıktan sonra
+butonun üzerinde beliren Hizmet Alanı Güncelle butonuna basar.
+Açılan Firma Hizmet Alanları Güncelle ekranından kaldırmak istediği hizmet alanlarını kaldırır ve eklemek
+istediği hizmet alanlarını ekler.
+Kaydet butonuna basarak firmanın hizmet türlerinin güncellenmesini sağlar."
+"Bir eczane, firma unvanını, firma ESY durumunu, firma adresini, firma e-mail adresini veya firma telefon
+numarasını nasıl günceller?","Öncelikle firma yetkilileri, il sağlık müdürlükleriyle görüşerek ESY Eczane servisindeki firmalarına ait ilgili
+bilgileri güncelletmeleri gerekmektedir.
+Daha sonra Firma Bilgilerim (bknz. Soru B1-1) ekranındaki Dış Sistem İşlemleri butonuna bastıktan sonra
+butonun üzerinde beliren ESY’den Güncelle butonuna basarak ESY servisinde güncellenen verilerin,
+ÜTS’deki firma bilgilerine de yansıması sağlanır.
+Ayrıca sistem periyodik olarak ESY’den güncel verileri çekerek otomatik olarak da güncelleme yapmaktadır."
+"Bir eczanenin sahibi vefat ettiyse ve sonrasında eczane Vereseli eczaneye dönüştüyse ve bu eczanenin
+ÜTS kaydı yoksa ilgili eczane ÜTS’ye nasıl kaydolur?","Normalde ÜTS’ye eczane kayıt işlemlerini eczane sahibi yapabilmektedir. Fakat vereseli eczanelerin eczane
+sahipleri vefat ettiğinden ötürü işlemi bu kullanıcılar yapamamaktadır. Bu durumda vereseli eczanenin işleri
+yürüten mesul müdür veya vefat eden eczanenin ailesinden biri, ÜTS’deki talep sistemi ile (bknz. Soru A1-
+11) veya telefon yoluyla TİTCK ile iletişime geçerek vereselilik durumunu TİTCK’ya iletir.
+TİTCK ilgili eczaneyi manuel bir şekilde sisteme ekler. Yani ilgili vereseli eczanenin kullanıcıları herhangi bir
+eczane başvurusunda bulunmazlar."
+"Bir eczane, ESY servisindeki durumunun faal olmaması sebebi ile ÜTS’de pasif duruma düştüyse tekrar
+nasıl aktif hale gelebilir?","Öncelikle firmanın tekrar aktif hale gelebilmesi için ESY servisinde de faal hale gelmesi gerekmektedir.
+Bunun için firma yetkilileri İl/ilçe sağlık müdürlükleriyle görüşerek firmalarını ESY servisinde faal duruma
+getirmelidirler.
+ESY Servisinde faal olmasına rağmen ÜTS’de firma kaydı henüz faal hale gelmedi ise firma, ESY bilgilerini
+servisten günceller."
+"Sisteme giriş sırasında “Sistem Kesintisi – Değerli ÜTS Kullanıcıları, Sistemde gerçekleştirilen bakım ve
+iyileştirme çalışmaları nedeniyle geçici bir süre erişim sağlanamayacaktır” hatası alınıyorsa ne yapılmalıdır?","En sık karşılaşılan durum, gerçekten sistemde kesinti varken ÜTS giriş sayfasını açıp ilgili hatayı aldığınızda,
+bu tarayıcı geçmişine (çerezlerine) yazılmaktadır ve hata giderilse bile hata alınmaya devam edilmektedir.
+Öncelikle yapılması gereken tarayıcı geçmişini/çerezlerini temizleyip tekrar denemek veya farklı bir tarayıcı
+ile ÜTS sistemine giriş yapmayı denemektir.
+Eğer sistemde geçmişi temizleyince veya farklı bir tarayıcı ile deneyince aynı hata alınıyorsa, o zaman
+gerçekten kesinti var demektir ve yapılması gereken sistem kesintinin giderilmesini beklemektir."
+"Sisteme giriş sırasında “ÜTS’de yetkiniz bulunmamaktadır. Bunun sebebi sistemde Kullanıcı kaydınızın
+olmaması ya da bütün mevcut Kullanıcı Hesaplarınızın Pasif durumda olması olabilir” hatası alınıyorsa ne
+yapılmalıdır?","Öncelikle sıklıkla karşılaşılan durum, ÜTS test ortamı ile ÜTS gerçek ortam bilgilerini karıştırmaktır. Hangi
+ortama giriş yapılmak istiyorsa, öncelikle tarayıcıya girilen ÜTS adresi kontrol edilmelidir:
+ÜTS Test Ortamı: https://utstest.saglik.gov.tr/UTS/
+ÜTS Gerçek Ortamı: https://utsuygulama.saglik.gov.tr/UTS/
+Sıklıkla karşılaşılan diğer durum ise her gece çalışan zamanlanmış görevler ile kullanıcıların ÜTS’deki
+firmalarındaki kayıtlı görevleri, ilgili dış sistemdeki (MERSİS, ÇKYS) görevleri sona erdiği için otomatik olarak
+sona erdirilir. Örnek olarak MERSİS servisinde imza yetkililiği sona ermiş bir firma imza yetkilisi veya ÇKYS
+servisinde mesul müdürlüğü sona ermiş bir firma mesul müdür. Bu sorunu çözmek için bknz. Genel Kullanıcı
+İşlemleri 
+Sıklıkla karşılaşılan diğer durum ise yabancı uyruklu bir kullanıcı, MERSİS servisindeki firmanın imza yetkilisi
+listesine pasaport numarası ile kayıt yaptırmıştır. (99 ile başlayan TC Kimlik numarasına o anda sahip
+olmadığı için kayıt pasaport numarası ile yapılmıştır) Fakat daha sonra 99 ile başlayan TC kimlik numarası
+edinir ve bu TC Kimlik numarasına sahip bir e-imza satın alır. Bu e-imza ile sisteme imza yetkilisi olarak kayıt
+olmaya çalıştığında, sisteme giriş yapmaya çalıştığında veya imza gereken işlemleri imzalamaya çalıştığında
+sistem hata atar. Bu durumda yabancı uyruklu kullanıcı, il ticaret sicil müdürlükleriyle görüşerek MERSİS
+servisindeki imza yetkilisi kaydının TC Kimlik numarasını 99 ile başlayan TC Kimlik numarası olarak
+güncelletmesi gerekmektedir. Bu güncelleme sonrası ÜTS’ye tekrar imza yetkilisi olarak kayıt olmalıdır."
+"Hesap değiştirme (bknz. Soru A1-3) işlemi sırasında kayıtlı olunan firma listesinde eskiden görünen bir firma
+kaydı artık görülmüyorsa veya sağ üstte çıkan kullanıcı ismi üzerine tıklayıp aşağı doğru beliren pencerede eskiden
+Hesap Değiştir butonun görünüyorken artık görülmüyorsa ne yapılmalıdır?","Öncelikle sıklıkla karşılaşılan durum, ÜTS test ortamı ile ÜTS gerçek ortam bilgilerini karıştırmaktır. Hangi
+ortama giriş yapılmak istiyorsa, öncelikle tarayıcıya girilen ÜTS adresi kontrol edilmelidir:
+ÜTS Test Ortamı: https://utstest.saglik.gov.tr/UTS/
+ÜTS Gerçek Ortamı: https://utsuygulama.saglik.gov.tr/UTS/
+Sıklıkla karşılaşılan diğer durum ise her gece çalışan zamanlanmış görevler ile kullanıcıların ÜTS’deki
+firmalarındaki kayıtlı görevleri, ilgili dış sistemdeki (MERSİS, ÇKYS) görevleri sona erdiği için otomatik olarak
+sona erdirilir. Örnek olarak MERSİS servisinde imza yetkililiği sona ermiş bir firma imza yetkilisi veya ÇKYS
+servisinde mesul müdürlüğü sona ermiş bir firma mesul müdür."
+"ÜTS’de firma başvurusu sonucunda 12 haneli firma numarası verildiyse ve bu numara MEDULA sistemi
+tarafından kabul edilmeyip, 13 haneli firma numarası bekleniyorsa, ne yapılmalıdır?","12 haneli firma numarası yalnızca test ortamında verilmektedir. Özellikle bu numara ÜTS gerçek ortamından
+verilen 13 haneli numara ile karıştırılmaması için ve test ortamı yalnızca test amaçlı olduğu için 12 haneli
+olarak verilir. Bu yüzden 13 haneli firma numarası alabilmek için, gerçek ortamdan da firma
+başvurusunda bulunmanız gerekmektedir."
+"TİTUBB firma aktivasyonu işlemi sırasında “Aktivasyon sırasında girilen TİTUBB numarası ile sistemde
+TİTUBB'dan aktarılmış bir firma olmalıdır.” hatası alınıyorsa ne yapılmalıdır?","Öncelikle TİTUBB firma aktivasyonu işleminin amacı, TİTUBB servisinde kayıtlı ve bilgileri geçerli olan
+firmalardan kayıtlı belgesi/ürünü bulunanların, ÜTS’de tekrar firma başvurusu ve ürün/belge kaydı gibi
+işlemlerle uğraşmadan ÜTS’ye aktarılarak kullanıcılara kolaylık sağlanmaktır.
+TİTUBB aktivasyonu yaptıktan sonra firmalar yeni bir başvuru yapmadan ÜTS’yi kullanabilirler.
+TİTUBB aktivasyonu için uygun olmayan firmalar aktivasyon işlemi yerine firma başvurusu yapmaları
+gerekmektedir.
+Özetle eskiden TİTUBB’da kaydı olan firmalar için 2 seçenek vardır:
+o Firma bilgileri geçerli ve kayıtlı belgesi/ürünü olan firmalar, yalnızca TİTUBB firma aktivasyonu
+yaparlar.
+o Firma bilgileri geçerli olmayan veya kayıtlı belgesi/ürünü olmayan firmalar, yalnızca firma
+başvurusu yaparlar ve başvuru sırasında TİTUBB firma numarasını başvuruya girerler.
+ Hata mesajı ise şunu ifade etmektedir: Aktivasyonu yapılmaya çalışan firma, belirli nedenlerden (Firma
+TİTUBB’da onaylı durumda değildir, firmanın vergi numarası TİTUBB’da geçersizdir, firmanın kayıtlı belgesi
+yoktur, firmanın TİTUBB’da faaliyet alanı Üretici/İthalatçı/Bayi/İhracatçı değildir, vb.) dolayı TİTUBB’dan
+aktivasyon için aktarılan firmalardan değildir. Bu durumda firmanın yapması gereken yalnızca firma
+başvurusu yapmak ve firma başvurusu sırasında TİTUBB Kaydı Var Mı sorusuna Evet cevabı verip TİTUBB
+firma numarasını başvuruya girmektir. Firma başvurusu tamamlandıktan sonra TİTUBB aktivasyonu
+yapmayacaktır."
+ÜTS’de firmanın devir işlemi durumunda ne yapılmalıdır?,"Firma devir işlemi ÜTS’de aynı firma kaydı üzerinde yapılmaktadır. Yani firmayı devralan kullanıcılar, yeni
+firma başvurusunda bulunmamalıdır.
+Firmayı devreden firma kullanıcılarının yapması gerekenler:
+Öncelikle MEDULA sistemindeki firma bilgilerim kısmındaki devredilen firma numarası bilgisi
+güncellenmeli veya silinmelidir, böylece firmayı yeni devralan firma kullanıcıları bu numarayı
+MEDULA’da kendileri kullanabilsin.
+Firmayı devralan kullanıcı veya kullanıcıları, firmaya Normal Kullanıcı olarak eklemelidir ki firmanın
+yeni sahip kullanıcıları ÜTS’ye giriş yapabilsin ve kullanabilsin. (bknz. Soru A1-7)
+Firmayı devralan firma kullanıcılarının yapması gerekenler:
+Öncelikle il sağlık müdürlükleriyle görüşerek ÇKYS servisindeki firma ruhsatının mesul müdür
+bilgisini ve firma vergi numarasını güncelletmesi gerekmektedir. Yani ÇKYS’deki firma ruhsatının
+vergi numarası, devralan firmanın vergi numarası olmalıdır.
+ÇKYS servisinden güncelleme işlemi gerçekleştirildikten sonra, devralan firma kullanıcılarından biri,
+ÜTS’de firma ÇKYS bilgilerini güncellemelidir. (bknz. Soru B5-1 veya Soru B9-1)
+Devralan firma kullanıcıları ÜTS’ye Normal Kullanıcı görevinde eklendikleri için görevleri İmza
+Yetkilisi olarak güncellenmelidir."
+"ÜTS’de iletişim bilgileri girme veya güncelleme işlemlerinde, e-mail adresini girip doğrulama kodu gönder
+butonuna bastıktan sonra girilen e-mail adresine gelen doğrulama kodunu sistemin kabul etmediği durumlarda ne
+yapılmalıdır?","E-mail adresinizi girildikten sonra Doğrulama Kodu Gönder butonuna 1 kere basmak gerekmektedir. Bazen
+e-mail sunucusundaki yoğunluktan ötürü doğrulama kodu gönderme işleminde gecikmeler
+yaşanabilmektedir. Tekrar Doğrulama Kodu Gönder butonuna tıklamadan, e-mail adresine doğrulama kodu
+gönderilene kadar beklemek gerekmektedir. Çünkü Doğrulama Kodu Gönder butonuna tekrar basıldığında,
+sistem yeni bir doğrulama kodu oluşturup bunu e-mail adresine gönderir ve önceki doğrulama kodunu
+geçersiz kılar."
+"ÜTS’de MERSİS’ten yapılan firma başvurularında ”İşlemi yapan kullanıcı, firmanın imza yetkilileri listesinde
+olmalıdır” hatası alıyorsa ne yapılmalıdır?","Sıklıkla karşılaşılan ilk durum, işlemi yapan kullanıcı gerçekte firmanın imza yetkililerinden olsa bile MERSİS
+servisinden firmanın imza yetkilisi listesinde bulunmayabilir. Bunu kontrol etmek için
+https://mersis.gtb.gov.tr adresine basit bir şekilde kayıt olunup, bu sisteme giriş yaptıktan sonra üst
+menüdeki Firma Sorgula butonuna basarak açılan sorgulama ekranında firmanın MERSİS numarası ile
+sorgulama yapıldığında, Arama Sonuçları bölümüne firma bilgisi gelmektedir. (Eğer firma bilgisi Arama
+Sonuçları bölümünde listelenmiyorsa, öncelikle girilen MERSİS numarasının doğruluğu teyit edilmelidir. Eğer
+numaranın doğruluğu teyit edildiyse, bu numara MERSİS’te firmanın güncel MERSİS numarası olmayabilir.
+İl ticaret sicil müdürlükleriyle görüşüp firmanın güncel MERSİS numarası öğrenilmeli ve bu numara ile
+sorgulama yapılmalıdır.) Arama Sonuçları bölümünde MERSİS numarası ve unvanı görünen firma bilgisi
+üzerine tıklandığında, ekranda Firma Bilgileri ve Firma Yetkilileri bölümü belirir. Firma Yetkilileri bölümünde
+firmanın MERSİS’te kayıtlı imza yetkilileri listelenmektedir. Eğer ilgili kullanıcı bu listede görünmüyorsa, il
+ticaret sicil müdürlükleriyle iletişime geçerek kendisini MERSİS’te firmanın imza yetkilisi olarak
+kaydettirmesi gerekmektedir.Sıklıkla karşılaşılan diğer durum ise yabancı uyruklu bir kullanıcı, MERSİS servisindeki firmanın imza yetkilisi
+listesine pasaport numarası ile kayıt yaptırmıştır. (99 ile başlayan TC Kimlik numarasına o anda sahip
+olmadığı için kayıt pasaport numarası ile yapılmıştır) Fakat daha sonra 99 ile başlayan TC kimlik numarası
+edinir ve bu TC Kimlik numarasına sahip bir e-imza satın alır. Bu e-imza ile sisteme giriş yapıp MERSİS’ten
+firma başvuru yapmaya çalıştığında e-imzasında bulunan 99 ile başlayan TC Kimlik numarası ile MERSİS
+servisindeki pasaport numarası ile uyuşmadığından sistem ilgili hatayı atar. Bu durumda yabancı uyruklu
+kullanıcı, il ticaret sicil müdürlükleriyle görüşerek MERSİS servisindeki imza yetkilisi kaydının TC Kimlik
+numarasını 99 ile başlayan TC Kimlik numarası olarak güncelletmesi gerekmektedir."
+"ÜTS’ye yapılan eczane başvuru sırasında “T.C. kimlik numaranıza ait ESY'de faal bir eczane kaydı
+bulunmamaktadır” hatası alıyorsa ne yapılmalıdır?","Bu hatanın 2 sebebi olabilmektedir:
+ESY servisinde eczacının TC kimlik numarasına ait bir eczane kaydı bulunmayabilir. Bu durumda da
+il sağlık müdürlükleriyle görüşerek eczaneyi ESY servisine kaydettirmesi gerekmektedir.
+ESY servisinde eczacının TC kimlik numarasına ait eczanenin durumu faal olmayabilir. Bu durumda
+da il sağlık müdürlükleriyle görüşerek eczanenin durumunu faal olarak güncelletmesi
+gerekmektedir.
+İl sağlık müdürlüklerinde ESY servisine eczane kaydı yapılırken eczane sahibi TC Kimlik numarası
+hatalı (Örnek: 12345678901 yerine 12345678910) girilmiş olabilmektedir. Bu durumda il sağlık
+müdürlükleriyle görüşerek eczane kaydının ait olduğu eczacı TC Kimlik numarası teyit ettirilmelidir."
+"Bir eczane sahibinin vefat etmesi durumunda, eczane vereseli eczaneye dönüşüyorsa, ÜTS’de ne
+yapılmalıdır?","Vereseli eczaneye tıklanınca açılan sayfadaki açıklamadan da anlaşıldığı üzere eczane, vefat eden eczacının
+çocuklardan biri eczaneyi devralıncaya kadar veya eczane mirasçılar tarafından tasfiye edilene kadar, eczane
+mesul müdürü tarafından idare edilmesi gerekmektedir. İki durumdan biri oluncaya kadar ESY’de eczane
+sahibi, vefat eden eczane sahibi olarak görünmeye devam etmektedir. Vereseli eczane işlemleri, il sağlık
+müdürlüklerinde yapılmaktadır.
+Vereseli eczane işlemleri yapıldıktan sonra ÜTS’de herhangi yeni bir eczane başvurusu yapmadan, mevcut
+eczane kaydı üzerinde ESY güncellemesi (bknz. Soru A4-1) yapılarak vereseli olma durumu ÜTS’ye taşınır.
+Sistem, ESY’den çektiği bilgilerle eczane unvanını vereseli olarak günceller. Eczane sahibi vefat ettiğinden
+ötürü eczanedeki kullanıcı hesabını pasifleştirilir. Ayrıca vereseli eczaneye yeni atanan mesul müdür de
+eczaneye Mesul Müdür görevinde yeni bir kullanıcı olarak eklenir."
+"ÜTS’de bir işlemi yapabilmek için gerekli olan sayfanın veya butonun görüntülenemediği durumlarda ne
+yapılmalıdır?","ÜTS’de farklı kullanıcı türleri için farklı yetki seviyesinde kullanıcı grupları bulunmaktadır. Kullanıcılar, yetki
+seviyesine göre farklı kullanıcı gruplarına atanarak yetkilendirme yapılmaktadır. Eğer bir kullanıcı bir işlemi
+yaparken bir butonu veya sayfayı görüntüleyemiyorsa, bu işlemi yapmaya yetkisi yok demektir. Bu durumda
+firma yetkili kullanıcıları ile görüşüp kendisinin atandığı kullanıcı grubunun güncellenmesini talep edilebilir."
+"Bir firmanın hem tıbbi cihaz alanında hem de kozmetik alanında faaliyeti bulunuyorsa, ÜTS’de ne
+yapmalıdır?","İlgili firma kullanıcıları tıbbi cihaz ve kozmetik faaliyet alanları için ayrı ayrı firma başvurusunda bulunmaları
+gerekmektedir. Yani bir firma kaydı ya tıbbi cihaz faaliyet alanlı ya da kozmetik faaliyet alanlı olabilmektedir,
+hem tıbbi cihaz hem kozmetik faaliyet alanlı olamamaktadır."
+"Bir Tıbbi Cihaz/Kozmetik firmasının birden fazla faaliyet alanı varsa, ÜTS’de ne yapmalıdır?","Tıbbi Cihaz firmasının yetkilileri, her faaliyet alanı için ÜTS’de farklı firma başvurusu yapması gerekmektedir
+çünkü ÜTS’de bir Tıbbi Cihaz firmasının yalnızca 1 faaliyet alanı olabilir.
+Kozmetik firmasının yetkilileri, tüm faaliyet alanları için ÜTS’de yalnızca 1 firma başvurusu yapması
+gerekmektedir çünkü ÜTS’de bir Kozmetik firmasının birden fazla faaliyet alanı olabilir."
+ÜTS Ürün Ortamı’na giriş yapabilmek için kullanacağım link nedir?,Ürün Ortamı’na giriş yapmak için https://utsuygulama.saglik.gov.tr/UTS/ linkini kullanabilirsiniz
+ÜTS Test Ortamı’na giriş yapabilmek için kullanacağım link nedir?,Test Ortamı’na giriş yapmak için https://utstest.saglik.gov.tr/UTS/ linkini kullanabilirsiniz.
+ÜTS’ye giriş yapabilmek için hangi yöntemleri kullanabilirim?,"ÜTS’ye e-Devlet Kapısı’na giriş yapmak için kullanmakta olduğunuz tüm yöntemler (e-Devlet Şifresi, e-İmza, Mobil İmza, İnternet Bankacılığı vb.) ve e-İmza ya da Mobil İmza ile giriş yapabilirsiniz."
+ÜTS üzerinde elektronik olarak imzalama işlemlerim için hangi yöntemleri kullanabilirim?,"ÜTS’de, bir dokümanı elektronik olarak imzalamanız gerekiyorsa, e-imza kartınız ile imzalama işlemlerinizi gerçekleştirebilirsiniz."
+e-İmza kartım ile başvuru imzalayacağım zaman “Sertifika Seç” uyarısı veriyor. Ne yapmalıyım?,"Bilgisayarınızda e-imza kartının çalışabilmesi için gerekli sürücülerin bilgisayarınızda kurulu olması gerekmektedir.
+
+Elektronik imza kartınızın bilgisayara takılı olduğuna emin olduktan sonra, turkiye.gov.tr adresine elektronik imza yoluyla giriş yapmayı deneyebilir misiniz (bilgisayarınızda e-imza kartınızın sürücülerinin doğru çalıştığını bu yolla teyit edebilirsiniz)? turkiye.gov.tr’ye giriş yapabiliyor olmanız, ÜTS’yi kullanabilmeniz için ön koşuldur. Eğer giriş yapamıyorsanız, e-imza kartı servis sağlayıcınız ile iletişime geçmeniz gerekmektedir."
+Firma ve kullanıcı işlemleri ile ilgili bilgilendirmeyi nereden öğrenebilirim?,Firma ve kullanıcı işlemleri için https://uts.saglik.gov.tr/?page_id=1019 adresinde yer alan ÜTS Kullanıcı ve Firma İşlemleri Yardım Kılavuzu’nu kullanabilirsiniz.
+Sistem Kullanıcısı (Sistem Token) tanımlama işlemini nasıl yapabilirim?,Sistem Token alma işlemi firma başına maksimum 2 adet olmak üzere sadece firma imza yetkilisi tarafından yapılabilir. Bu işlem Kullanıcı menüsü altındaki Sistem Kullanıcısı Tanımlama İşlemleri altından “Sistem Tokeni Al” düğmesi ile sadece firma imza yetkilisi tarafından gerçekleştirilebilir.
+Ürün ortamı ile test ortamında kullanılan sistem tokeni aynı mıdır?,Ürün ortamı ile test ortamında kullanılan sistem tokeni farklıdır. Her ortam için ayrıca Sistem Tokeni alınması gerekmektedir.
+"Sağlık Hizmet Sunucusu kaydında kullanıcılar nasıl tanımlandı, yeni kullanıcı tanımlamasını nasıl yaparız, ÜTS’de hiç işlem yapmadık?","Kamu Hastaneleri,İl Sağlık Müdürlükleri, İlçe Sağlık Müdürlükleri, muayenehane ve polikliniklerin kayıtları tarafımızca ÇKYS’den otomatik olarak çekilmiştir. ÇKYS’de Kurum adına tanımlı kullancılar ÜTS’ye de yansımıştır. Yeni kullancı tanımlanmak istenildiğinde ÇKYS’de Kurum adına kullanıcının tanımlamasının yapılması gerekmektedir. Sistemler arasında entegrasyon bulunduğu için ÇKYS’de tanımlı kullanıcı ÜTS’ye de yansıyacaktır. Özel Hastanelerde kullanıcı tanımlama işlemleri Kullanıcı–>Kullanıcı Hesabı İşlemleri menüsü üzerinden hastane sorumlusu tarafından yapılmaktadır."
+ÜTS üzerine yeni kaydı yapılan belgelere nasıl numara verilecektir?,"Aktarım sırasında firma numaraları TİTUBB’daki haliyle 2667269xxxxxx şeklinde aktarılacaktır. ÜTS’de oluşturulacak belge numaraları 13 haneli firma numarasının son 7 hanesi yanına eklenen UB1, KK1, vs. şeklinde oluşturulacaktır (9xxxxxx-UB1 gibi)."
+Geçici barkodlu tıbbi cihazlarım ÜTS’ye aktarılacak mı?,Geçici barkodlu tıbbi cihazlar ÜTS’ye aktarılmayacaktır.
+Belgem reddedildiğinde belgeye bağlı ürünlerim Reddedildi durumuna geldi. Bu ürünleri tekrar nasıl kayıtlı duruma getirebilirim?,"1. İlk olarak ürünlerin ilişkili olduğu belgenin kayıtlı duruma gelmesi gerekmektedir. Eğer ürünlerle ilişkilendirmek üzere yeni bir belge varsa bu belgenin de kayıtlı olması gerekmektedir.
+2. Güncelleme yapılacak ürünler, Tıbbi Cihazlarımı Listele ekranından belge numarası girilerek seçilir.
+3. Listelenen ürünler Excele Aktar düğmesinden Kriterlere Uyan seçeneği seçilerek gelecek olan eposta ile kaydedilir.
+4. Gelen zip dosyası içerisindeki belge numarası alanı eğer yeni bir belge ile ilişkilendirilmesi isteniyorsa güncellenir.
+5. Ürünlerin görsel ve etiket alanlarında güncelleme yapılmak istenmiyorsa excelden bu alanlar silinir.
+6. Tıbbi Cihaz Bildirimleri ekranından Ekle düğmesinden Toplu Tıbbi Cihaz Ekle seçeneği seçilerek hazırlanan excel dosyası ile toplu olarak taslak tıbbi cihazlar oluşturulur.
+7. Tıbbi Cihaz Başvuru işlemlerinden başvuru oluşturup taslak durumdaki ürünlerin TİTCK incelemesine gönderilmesi sağlanır."
+Fiziki evrak gerektiren bir belge başvurusu yaptım fakat başvuru içerisindeki belge bilgilerinde hata bulunmaktadır. Bu bilgileri nasıl düzeltebilirim?,"– Bir belge numarası firmada bir kere kullanılabildiğinden aynı numaraya sahip yeni bir belge eklenememektedir.
+– Başvuru içerisinde bulunan belge, başvuru sonlanmadan veya iptal edilmeden güncellenememektedir.
+
+Bu belgenin güncellenebilmesi için belge başvurusunun firmalar tarafından aşağıdaki adımlar izlenerek iptal edilmesi ve tekrar başvuru oluşturulması gerekmektedir.
+1- Başvuru detayı açılır İptal Et düğmesine tıklanır ve onaylanır.
+2- Sistem başvuruyu İptal Edildi durumuna, içerisindeki belge kayıtlarını ise Taslak durumuna getirir.
+3- Belge üzerinden gerekli güncellemeler yapılarak tekrar başvuru oluşturulur."
+"Tıbbi cihazlarımın tamamını Excel’e aktarmak istiyorum ama ürün listeleme tablosunun altında yer alan Excel ikonu ile yapmaya çalıştığımda tüm ürünlerimi aktaramıyorum. Ayrıca, ürünlerimin tüm bilgilerini göremiyorum. Nasıl bir yol izlemeliyim?","“Tıbbi Cihazlarımı Listele” sayfasının sağ üst kısmında bulunan “Tüm Tıbbi Cihazları Excele Aktar” butonu yardımı ile tüm ürünlerinizin toplu bir şekilde dökümünü alabilirsiniz. Döküm almış olduğunuz Excel dosyası, ÜTS üzerine toplu aktarım yapabilmeniz için de uygundur ve ürünlerinizin tüm bilgilerini içerecek yapıdadır."
+Kayıtlı ürünlerim KİK programında gözükmüyor?,"Hem ÜTS’de hem de TİTUBB’da kayıtlı ürünler için Tıbbi Cihaz menüsü altındaki İhale Bildirimi ekranı ya da doğrudan temim işlemleri için https://utsuygulama.saglik.gov.tr/UTS/vatandas#/dogrudanTemin adresi kullanılmalıdır. Bu ekranlarda hem ÜTS’de hem de TİTUBB’da kayıtlı ürünlerle, bildirim dosyalarını hazırlayabilirsiniz."
+ÜTS’de ürün kayıtlı ancak MEDULA’da onay yok diyor?,ÜTS’nin döndüğü bilgi https://utsuygulama.saglik.gov.tr/UTS/vatandas#/vatandasCihazDurumSorgula adresinden görülebilir. ÜTS bu bilgiyi MEDULA’ya dönmektedir. MEDULA tarafında yapılan işlemler ile ilgili ÜTS’nin bilgisi bulunmamaktadır.
+Ürün TİTUBB’da kayıtlı ama MEDULA’da ret görünüyor?,MEDULA üzerinden yapılan sorgu hem ÜTS’yi hem de TİTUBB’u kullanmaktadır. Eğer ürün ÜTS’ye geçmişse ÜTS’den cevap dönmekte TİTUBB’a gidilmemektedir. ÜTS’de yoksa TİTUBB’a gidilip cevap dönülmektedir. Bu durumda ürün ÜTS’ye geçtiği için ÜTS’den cevap dönülmüştür.
+"Test ortamında ürün kaydı yapmak için ilgili alanları dolduruyorum. Ancak girmiş olduğum GMDN, Branş Kodu, GTİP Kodu vb. alanları Sistem kabul etmiyor, ne yapmalıyım?","Hatalı veri girişinin engellenebilmesi için GMDN, Branş Kodu, GTİP Kodu vb. alanlar referans alan olarak tasarlanmıştır.
+
+Test Ortamında eksik olan GMDN, Braş Kodu, GTİP Kodu vb. alanların eklenmesi/güncellemesi işlemleri İdare’nin kontrolündedir. Eksik olan alanlar ile ilgili İdari bir talep açabilirsiniz, İdare talebinizi değerlendirdiğinde, mutlaka size dönüş yapılacaktır.
+
+Şu aşamada, farklı kodlar kullanarak test işlemlerinize devam edebilirsiniz. Gerçek ortama ürün bilgilerinizi girerken bu alanları güncelleyerek girebilirsiniz."
+Alma bildiriminin iptali nasıl yapılacaktır?,ÜTS de Alma İptal Bildirimi şeklinde bir bildirim türü bulunmamaktadır. Yapılan alma bildiriminin iptali için öncelikle tarafınıza verme bildiriminde bulunan firmaya almış olduğunuz ürünleri verme bildirimi ile iade etmeniz ve karşı firmanın alma bildirimi ile bu ürünleri alması gerekmektedir.
+Tıbbi Cihaz Listele ekranında kayıt durumu “Sistemde Tekil Ürünü Var” olarak görünen ürünler ne ifade etmektedir?,Bir ürünün kayıtlı olduğu durumda ÜTS’de tekilleştirilmesi ve sonrasında ürün güvenliğini etkilemeyen bir sebeple ürün kaydının düşmesi durumunda Tıbbi Cihaz Listele ekranında kayıt durumu “Sistemde Tekil Ürünü Var” olarak görünmektedir. “Sistemde Tekil Ürünü Var” şeklinde görülen ürünlerin sağlık hizmet sunucuları tarafından alımlarında sorun olmadığı hususunda 2019/19 Sayılı Tıbbi Cihazlarla İlgili Mal ve Hizmet Alımı İşlemleri Genelgesi’nde hükümlere yer verilmiştir.
+"Verme bildirimi yaptığım firma/kurum “Almak İstemiyorum” seçeneğini seçerek bildirimi kabul etmedi, ne yapmalıyım?",Ürün Hareketleri–>Verme/Alma Bildirimi–>Alınmak İstenmeyen Verme Bildirimlerim ekranından ilgili bildirim seçilerek “Verme İptal Bildir” işlemi yapılmalıdır. Verme İptal bildirimi yapılmadan ilgili ürün için yeni bir verme bildirimi gerçekleştirilememektedir.
+"Tarafıma yapılan verme bildirimleri için toplu bir şekilde “Almak İstemiyorum” seçeneğini seçmek istiyorum, ne yapmalıyım?",Verme/Alma Bildirimi–>Toplu Almak İstemiyorum ekranından tarafınıza yapılan verme bildirimleri için “Toplu Almak İstemiyorum” seçeneğini seçebilirsiniz.
+Otomatik Alma Bildirimi ve Verme İptal Bildirimi nasıl gerçekleşmektedir?,Sistem tarafından yapılan otomatik alma ve otomatik verme iptal bildirimleri geçici olarak pasif durumdadır. Şuan sistem otomatik bildirim yapmamaktadır.
+"Eksik alma bildirimleri ekranında yer alan “Görüldü”, “Görülmedi” alanı neyi ifade etmektedir?","“Tarafınızca ÜTS’de verme bildirimi yapılan ürünün, alma bildirimi yapan firma tarafından verilen adetten az alınması durumunda “Eksik Alma Bildirimi” alanına bu bildirime ilişkin bilgi düşmektedir. Tarafınızdan kaç adet tıbbi cihazın verme bildirimi yapıldığı ve karşı tarafça kaç adeti için eksik alma bildirimi yapıldığı görüntülenmektedir. Bu ekran ile eksik alma bildirimlerinden haberdar olmanız sağlanmaktadır. Gördüğünüz, incelediğiniz, haberdar olduğunuz bildirimleri görüldü olarak işaretleyebilirsiniz. Görülmedi olarak işaretledikleriniz ise yapmış olduğunuz hareketlerde bilgilendirme olması açısından bu ekranda kalmaya devam edecektir. Bu sayede eksik alma bildirimlerinizi kontrol etmeniz sağlanmış olacaktır. Ekran tamamen sizlerin takip sürecini kontrol edebilmeniz adına sizler için geliştirilmiştir."
+Verme bildirimi yapılırken belge numarası alanına hangi belgeye ait numara girilmelidir?,"Verme bildirimi alanındaki belge numarası alanına firmaların karşılıklı olarak tıbbi cihaz alma verme işlemlerinde takiplerini, iletişimi kolaylaştırmak adına kullandıkları herhangi bir bilgi veya belge numarası (fatura, irsaliye vs.) girilebilmektedir. Bu alan yalnızca firmaların kendi aralarında iletişimi kolaylaştırmak adına eklenmiştir ve girilen belge numarasının ÜTS’de kontrolü yapılmamaktadır."
+Tıbbi cihazlar için Kozmetik firmalara verme bildirimi yapılırken hangi bildirim türü ile işlem gerçekleştirilmelidir?,ÜTS’de kozmetik firması olarak kayıtlı bulunan firmalar için ÜTS de Kurum Numarası oluşturulduğundan bu firmalara tıbbi cihazlar için verme bildirimi yapılırken “Kozmetik Firmaya Verme Bildir” seçeneği seçilerek işlem gerçekleştirilmelidir. Bu bildirim için karşı tarafta herhangi bir alma bildirimi yapılmasına gerek yoktur.”
+" Hastanelere tanıtım amaçlı bedelsiz ürün veriyoruz, bunlar için bildirim yapacak mıyız?","ÜTS’de fiziki ürün nerede bunun kontrolü yapılmaktadır, bu sebeple bedelsiz verilen ürünler için de verme bildirimi yapılması gerekmektedir. Verme bildirimi yapılırken “Bedelsiz Numune Mi” sorusu bulunmaktadır, bu alanı “Evet” seçerek bildirimi yapabilirsiniz."
+Verme bildirimi yaptığım ürünler için karşı taraf eksik alma bildirimi yapmış bu durumda alınmayan ürünler için ne yapmalıyım?,"Verme bildiriminde karşı taraf verilen adet kadar alma bildirimi yapmadığında; alınmayan adet kadar ürün, verme bildirimi yapan tarafın stoğunda kalmaya devam etmektedir. Eksik alma bildirimleri ise Ürün Hareketleri–>Verme/ Alma Bildirimi–>Eksik Alma Bildirimleri ekranından görülebilmektedir. Ayrıca, karşı taraf sehven eksik alma bildirimi yapmışsa alınmayan adet kadar yeni bir verme bildirimi yapılabilir."
+"Tarafıma yapılan verme bildirimleri için toplu bir şekilde alma bildirimi yapmak istiyorum, ne yapmalıyım?",Verme/Alma Bildirimi–>Toplu Alma Bildir ekranından tarafınıza yapılan verme bildirimleri için toplu bir şekilde alma bildirimi yapabilirsiniz.
+Firmamı devrettim üzerimde bulunan tekil ürünlerin aktarımı nasıl olacak?,"Firmanın ÜTS’de durumu pasif olsa da firmada bulunan aktif kullanıcı, verme bildirimi ile firmanın stoğunda bulunan ürünleri ilgili taraflara verebilir."
+"Hastaneye verme bildirimi yaptık, o alma bildirimi yaptı, fakat sonrasında tıbbi cihazın yanlış olduğunu fark ettik ne yapacağız?",ÜTS’de iki firma/kurum arasındaki el değiştirmeler hep verme ve alma bildirimleri ile yapılır. Bu durumda yanlışlıkla alma bildirimi yapan taraf aldığı yere verme bildirimi yapacak ve siz de alma bildirimi yapacaksınız. Sonrasında doğru yere doğru ürünü verme bildirimi ile ileteceksiniz.
+Verme bildirimini yaptıktan sonra karşı tarafın alma bildirimi yapmadığı durumda ne olacak?,Alma bildirimi yapılmadığı sürece tekil ürün verme bildirimi yapan taraf üzerinde kalmaya devam eder. Bu konuda askıda kalan ürünle ilgili bir süre sınırı bulunmamaktadır.
+Konsinye ürünleri hastaneye verirken hangi bildirimi kullanmalıyım?,"ÜTS’deki tüm el değiştirme işlemleri verme ve alma bildirimleri ile yapılmaktadır. Konsinye ürünler için de verme ve alma bildirimleri kullanılmalıdır. Ancak, hangi aşamada kullanılacağı üretici/ithalatçı firma ile sağlık hizmet sunucusu arasındaki ilişkiye bağlıdır.
+Şöyle ki; üretici/ithalatçı firma konsinye ürünleri sağlık hizmet sunucusuna verir ancak ÜTS üzerinden bildirimini yapmaz. Operasyon sonrasında hangi ürünlerin kullanıldığı bellidir ve bu ürünler için sağlık hizmet sunucusuna verme bildirimi yapılır ve sağlık hizmet sunucusu tarafından da alma bildirimi yapılır. Ardından fatura kesilir. Bir diğer seçenek de en başında tüm konsinye ürünler için verme (ÜTS üzerinde de) bildirimi yapılır. Sağlık hizmet sunucusu da alma yapar. Operasyon sonrasında sağlık hizmet sunucusu tekrardan konsinye ürünleri firmaya verir. Kullanılan ürünler için tekrardan verme yapılır."
+Üretim/ithalat bildirimi yaparken elimizde bulunan ürün miktarı daha az sayıda girilmiştir. Ne yapmalıyız?,"Söz konusu tekil ürün bilgileri ile aynı olacak şekilde (ürün numarası, lot numarası, üretim tarihi) yeni Üretim/ithalat bildirimi yaparak eksik kalan miktarı tamamlayabilirsiniz. Örneğin; 15 tane ithal etmek istemiştiniz, ilk bildirimde 10 adet ile bildirim yaptınız. Sonra hatayı farkettiniz, aynı bilgilerle 5 adetlik bildirim yaparsanız eski adetin üzerine eklenerek 15 adet stoğunuz oluşacaktır."
+Üretim/ithalat bildirimi yaparken elimizde bulunan ürün miktarından daha fazla sayıda adet girilmiştir. Ne yapmalıyız?,"Üretim/ithalat bildiriminden sonra tekil ürünler hareket ettirilmemişse Bildirim Listele/İptal/İade ekranından bildirim iptal edilerek, doğru bilgilerle yeni bildirim yapabilirsiniz. Tekil ürünler hareket ettirilmiş ise fazla olan miktar için Ürün Hareketleri–> Tüketiciye Verme/Kullanım/Diğer bildirimler ekranından söz konusu tekil ürün seçilerek, fazla olan miktar kadar “HEK/Zayiat Bildirimi” yapılabilir. HEK/Zayiat Bildirimi yapılırken “HEK/Zayiat Tür Bilgisi” “Stok Düzeltme” olarak seçilmelidir."
+"Üretim/ithalat bildirimi yaparken üretim/son kullanma tarihini yanlış girdim, tarih bilgilerini nasıl düzeltebilirim?","Üretici/ithalatçı firmalar Ürün Hareketleri–>Üretici/İthalatçı Tekil Ürün Sorgula–>Sistem İçindeki Tekil Ürünler ekranından ürün numarası ve seri/lot numarası ile sorgulama yaparak, ilgili ürüne ait sistemdeki tüm tekil ürünlerin üretim/son kullanma tarihinini güncelleyebilmektedir."
+Sistem/İşlem paketleri için üretim bildirimi nasıl yapılır?,"Sistem/işlem paketi üretim bildirimleriniz için öncelikle sistem/işlem paketini oluşturan tekil ürünler stoğunuzda bulunmalıdır. Sonrasında sistem/işlem paketini üretim bildirimi yaparken mevcut stoğunuzdaki tekil ürünleri seçmelisiniz. Otomatik olarak sistem/işlem paketine eklenen tekil ürünler stoktan düşüp, sistem/işlem paketi stoğunuzda oluşacaktır."
+"Kullanım bildirimi yaparken “Tekil ürün kullanım bildirimi koşullarını sağlamadığı için bildirim yapılamaz.” hatası alıyorum, ne yapmalıyım?","Tekil ürüne kullanım yapılabilmesi için tekil ürünün ait olduğu ürünün belirli koşulları sağlaması gerekmektedir. Eğer ürün koşulları sağlamıyorsa sistem kullanım bildirimi yapılmasına izin vermemektedir.
+1- Ürün tek kullanımlıksa ve SUT eşleşmesi varsa kullanım yapılabilir.
+2- Ürün sınırlı kullanımlıksa ve SUT eşleşmesi varsa kullanım yapılabilir.
+3- Ürün tek kullanımlık veya sınırlı kullanımlık değil, ancak ürünün “Tek hastaya kullanılabilir mi?” alanı “Evet” ise kullanım yapılabilir.
+4- Ürünün “Vücuda implante edilebilir mi?” alanı “Evet” ise kullanım yapılabilir.
+Ürün bu koşullara sahip değil ancak kullanım yapılması gerektiğini düşünüyorsanız taleple durumu ilettiğinizde TİTCK yetkilileri kontrolü gerçekleştirmektedir."
+MEDULA’da kesinleştirme işlemi yapıldıktan sonra kullanım bildirimi nasıl iptal edilir?,"Öncelikle MEDULA’da gerçekleştirilen kesinleştirme işlemi SGK servisleri aracılığıyla iptal edilir, sonra kullanım bildiriminin ÜTS’de iptal edilmesi gerekmektedir."
+"ÜTS’de gerçekleştirdiğim kullanım bildirimini MEDULA’ya bildirirken kişi kimlik bilgilerinin uyuşmadığına dair hata mesajı alıyorum, ne yapmalıyım?","ÜTS’de kullanım bildirimi yaparken girilen kişi kimlik bilgisi türü ile MEDULA ekranlarında girilen kişi kimlik bilgisi türü aynı olmalıdır.
+Örneğin, ÜTS’de bildirimi T.C. kimlik numarası ile yaptıysanız, MEDULA üzerinde YUPASS ile bildirmeye çalışırsanız hata alırsınız, ÜTS’de de YUPASS ile bildirim yapmanız gerekir."
+Kullanım bildirimi yapmak istediğimizde “Kullanım sayısı sınırsız olan ürünler için kullanım bildirimi yapılamaz.” uyarısını neden alıyorum?,Tıbbi cihaz bilgileri içerisinde “Tek Kullanımlık mı?” için hayır denilmesi ürünün çok kullanımlık olduğu anlamına geliyor. Bundan sonra “Sınırlı Kullanım Sayısı Var mı?” sorusu soruluyor. Kullanım sayısı sınırsız denilirse bu hatayı alırsınız. Çok kullanımlık ürünler için kullanım bildirimi yapılamaz.
+"ÜTS’de yaptığım kullanım bildirimini MEDULA’da “ÜTS Kesinleştirme” işlemi yapmak istediğimde “Bildirim aktif olmalıdır” hata mesajını almaktayım, ne yapmalıyım?",MEDULA’da “ÜTS Kesinleştirme” işleminde kullanılan bildirim kodu ÜTS’de aktif bir bildirime ait olmadığında bu hata ile karşılaşılmaktadır. Kesinleştirmede kullanılan bildirim kodu ile ÜTS’de yapılan ve MEDULA’ya bildirilmek istenen kullanım bildirimi kodu kontrol edilmelidir. Söz konusu bildirim iptal edilmiş veya yanlış bildirim türüne ait kod gönderilmiş olabilir.
+"ÜTS’de yaptığım kullanım bildirimini MEDULA’da “ÜTS Kesinleştirme” işlemi yapmak istediğimde ÜTS kullanım bildirimdeki adet ile hizmetdeki adet bilgisi uyuşmamaktadır. ” hata mesajını almaktayım, ne yapmalıyım?","Üretici/İthalatçı firmanın ürün kaydı yaparken eklediği yüzey alanı bilgisi kullanım bildirimini etkilemektedir. ÜTS kullanım kesinleştirme esnasında SGK ürün yüzey alanına göre hesaplama yapmaktadır. Bu nedenle adet bilgisi hesaplanarak MEDULA üzerinden istek yapılmalıdır. 
+
+Örneğin, ürün tanımında ürünün yüzey alanı 3.25 cm2 olarak verildiyse, kullanım bildirimi de 5 adetlik yapıldıysa, MEDULA “ÜTS Kesinleştirme” işlemi yapılırken adet yüzey alanı*bildirim adedi hesaplanarak yapılmalıdır. Yani 5*3.25=16.25 ile yapılmalıdır. Aksi takdirde MEDULA “ÜTS kullanım bildirimdeki adet ile hizmetdeki adet bilgisi uyuşmamaktadır. ÜTS adet : 5×3.25 , hizmet kaydı yapılan adet : 5.0″ olarak hata verecektir. 
+
+HBYS yazılımcıları bildirim yapılmak istenen ürüne ait yüzey alanı bilgisini ÜTS’den servisler aracılığıyla alır, MEDULA’ya kesinleştirme isteğini gönderirken kullanıcının girdiği bildirim adeti*yüzey alanı hesabını yapar ve istekte bu hesabı gönderir. "
+"“Ürün tüketim bildirimi koşullarını sağlamamaktadır.” şeklinde hata almaktayım, ürünün sistemden çıkışını nasıl sağlayacağım?","Ürünlerin sistemden çıkış bildirimleri, ürün kaydı esnasında sorulan sorulara verilen cevaplar doğrultusunda belirlenmektedir.
+1- Ürün tek kullanımlıksa ve SUT eşleşmesi yoksa tüketim yapılabilir.
+2- Ürün sınırlı kullanımlıksa ve SUT eşleşmesi yoksa tüketim yapılabilir.
+ÜTS’de talep bildir alanına ilgili hususu açıklayan bir metin ve örnek barkodlarla talep oluşturulması gerekmektedir. Konu üzerinde Kurumumuzca tesis edilecek değerlendirme sonucunda söz konusu ürünlerin tüketim ya da kullanım bildiriminden uygun olan bildirim ile çıkışının sağlanması için sistemde tanımlama gerçekleştirilecektir."
+Vatandaşa reçete karşılığı verilen optik tekil ürünler için ÜTS’ye Tüketiciye Verme Bildirimi yapılacak mıdır?,"Reçeteli optik tekil ürünler tüketiciye verilene kadar ÜTS’ye Üretim Bildirimi, İthalat Bildirimi, Verme Bildirimi, Alma Bildirimi (ve gerekli görülen diğer bildirimler) yapılacaktır. Ancak bu tekil ürünler tüketiciye verildikten sonra bu durum hâlihazırdaki gibi MEDULA’ya bildirilecektir; ÜTS’ye ayrıca “Tüketiciye Verme Bildirimi” veya “Tüketiciden İade Alma Bildirimi” yapılmayacaktır."
+TİTUBB’a yapılan seri bildirimleri ÜTS’ye de yapılacak mıdır?,TİTUBB’a yapılmış olan bildirimlerinizin tekrardan ÜTS’ye girilmesine gerek yoktur. TİTUBB’da olmayan bildirimler ÜTS’ye yapılacaktır.
+TİTUBB’a yapılan seri bildirimleri için ÜTS’de verme alma yapılacak mıdır?,TİTUBB’a yapılmış olan bildirimler için ÜTS’de verme-alma işlemleri yapılmayacaktır.
+"ÜTS’de tanımsız yere verme bildirimi yapmak istediğimde “ÜTS’de kayıtlı olan bir firmaya tanımsız yere verme yapılamaz” hatası almaktayım, ne yapmalıyım?","ÜTS’de tanımsız yere verme bildirimi; ÜTS’de hiçbir zaman kaydı gerçekleşmeyecek olan firmalara(market, avm, hava alanı, ..vb.) tıbbi cihaz satışı gerçekleştirildiğinde yapılması gereken bir bildirim türüdür. ÜTS’de kayıtlı olan tıbbi cihaz firmaları veya sağlık hizmet sunucularına tıbbi cihaz satışı gerçekleştirildiğinde “Verme Bildirimi” yapılmalıdır."
+ Envanter Bildirimininde Kamu Hastaneleri Genel Müdürlüğü’ne bağlı hastanelerin yapması gereken işlemler nelerdir?,Mevcut durumda KHGM ye bağlı hastanelerin envanterlerinin MKYS üzerinden otomatik aktarımının gerçekleştirilmesi için çalışma yürütülmektedir. Halihazırda MKYS’de yer alan bilgilerinizin güncel tutulmasını sağlayınız.
+"Envanter bildirimi yapmak istiyorum ancak sistemde ürünü bulamıyorum, ne yapmalıyım?",Eğer ürün ÜTS’de kayıtlı bir ürün ise Ürün Hareketleri–>Envanter Bildirimi alanından bildirim yapmanız gerekemktedir. Eğer ürün TİTUBB’da kayıtlı bir ürün ise; Tıbbi Cihaz–>Envanter Ürün Listele alanından öncelikle ürünün TİTUBB’dan getirilmesi gerekir. Sonrasında ÜTS’de kayıtlı ürün gibi Envanter Bildirimi yapılması gerekir. Ürünün TİTUBB ve ÜTS’de kaydı bulunmamakta ise bu ürünlerde yöntem geliştirilene kadar bildirim yapılması beklenmemektedir.
+Bir ürünün lot mu seri mi takip edileceği nasıl karar veriliyor?,Bir ürünün seri ya da lot bazlı takip edileceğine Üreticisi/İthalatçısı karar verir. TİTCK sadece ürünün takip edilip edilmeyeceğini belirler. Nasıl piyasaya arz edileceği Üreticinin/İthalatçının kararıdır.
+Herhangi bir ürünün herhangi bir zamanda nerede olduğunu görebiliyor muyuz?,Tüm firmalar tekil ürünü verdikleri bir sonraki noktayı görebilirler. Üretici/İthalatçı firmalar ise tekil ürünün anlık olarak hangi firma/kurum üzerinde olduğunu görebilirler ama hangi noktalardan geçerek o firmaya/kuruma ulaştığını göremezler.
+Çoklu paket halinde piyasaya arz edilen tıbbi cihazlarda hem dış pakette hem de paket içindeki ürünlerin ambalajında farklı ürün numaraları (barkod) bulunması durumunda ürün kaydı ve tekil bildirim işlemleri nasıl gerçekleştirilmektedir?,İlgili hususta detaylı açıklamaya şu bağlantıdan ulaşabilirsiniz: https://uts.saglik.gov.tr/wp-content/uploads/icDisBarkodDuyuru.pdf
+Beşeri tıbbi ürünler ile birlikte piyasaya arz edilen tıbbi cihazların tekil bildirimi nasıl gerçekleştirilcektir?,İlgili hususta detaylı açıklamaya şu bağlantıdan ulaşabilirsiniz: https://uts.saglik.gov.tr/wp-content/uploads/2019/UTSKaydinaVeTekilBildirimlerineIliskinDuyuru.pdf
+Bildirim Listele/İptal/İade ekranında yanlış yaptığım verme bildirimini iptal etmek istediğimde “İptal Et” butonu çıkmıyor. Sebebi nedir?,"Yapılan verme bildirimi için karşı taraf alma bildirimi yaptığı durumda “İptal Et” butonu çıkmamaktadır. ÜTS’de ürünler için tüm el değiştime işlemleri Verme/Alma Bildirimi ile gerçekleştirilmekte olup, verme bildirimi yapılan taraf ile iletişime geçerek ilgili ürünlerin tarafınıza verme bildirimi ile gönderilmesini sağlayınız."
+Bildirimim “Bildirim Listele/İptal/İade” ekranında görüntülenebilmesine rağmen “Ayrıntılı Sorgulama” ekranlarından görüntülenemiyor. Sebebi nedir?,Ayrıntılı Sorgulama ekranları raporlama ve listeleme kolaylığı sağlaması için oluşturulan ekranlardır. Yapılan bildirimler periyodik aralıklarla bu tablolara aktarılmaktadır. Aktarım işleminde yaşanabilecek sorunlar nedeniyle anlık veriyi gösteremeyebilmektedir. Bu durumda bildirimlerinizi ve tekil ürünlerinizi anlık olarak sorgulayabileceğiniz ekranlar Bildirim Listele/İptal/İade veya Verme Bildir ekranları gibi bildirim yapılabilen Tekil Ürün Sorgulama ekranlarıdır. İlgili tutarsızlıklar teknik ekip tarafından tespit edilebilmekte ve zaman içinde güncellemeler sağlanmaktadır.
+ Excel ile bildirim yapamıyorum. Sebebi nedir?,Ürün hareketleri–> Excel ile Toplu Bildirim kısmından güncel excel şablonunu tekrar indiriniz. Excel şablonu üzerinde ve aşağıda yer alan sekmelerde sizi yönlendirici/bilgilendirici bilgiler yer almaktadır. Oradaki bilgilere harfiyen uyunuz. Bu şekilde yaptığınız taktirde sorun yaşamayacaksınız.
+Allogreft ürünler ÜTS’de yer almakta mıdır?,"Allogreft ürünler ile ilgili olarak yetkili kurum T.C. Sağlık Bakanlığı-Sağlık Hizmetleri Genel Müdürlüğü-Kan, Organ ve Doku Nakli Hizmetleri Dairesi Başkanlığıdır. İlgili daire başkanlığının iletişim bilgilerine https://shgm.saglik.gov.tr adresinden ulaşabilirsiniz."
+"ÜTS’de kayıtlı olan bir kullanıcı, sistemde işlem yaptığı mevcut kullanıcı hesap bilgilerini nasıl görüntüler?","Kullanıcı sisteme giriş yaptıktan sonra, ekranın sağ üst köşesinde bulunan kendi adına tıklar. Ardından açılan menüden ""Hesap Bilgilerim"" seçeneğine tıklar. Kullanıcı Hesap Detayım penceresindeki Kullanıcı Bilgileri sekmesinde şu anda kullandığı hesap bilgilerini görüntüler."
+"ÜTS üzerinde kayıtlı bir kullanıcının, şu anda kullandığı hesap bilgilerini nasıl inceleyebilir?","Giriş yaptıktan sonra, kullanıcı ekranın sağ üst köşesindeki kendi adını seçer. Ardından açılan menüden ""Hesap Bilgilerim"" seçeneğini seçer. Kullanıcı Hesap Detayım penceresindeki Kullanıcı Bilgileri sekmesinde mevcut işlem yaptığı hesap bilgilerini gösterir."
+"ÜTS'de kaydı olan bir kişi, mevcut hesap bilgilerini nasıl kontrol edebilir?","Kullanıcı giriş yaptıktan sonra, ekranın sağ üst köşesinde bulunan adına tıklar. Sonrasında açılan menüden ""Hesap Bilgilerim"" seçeneğine dokunur. Kullanıcı Hesap Detayım penceresindeki Kullanıcı Bilgileri sekmesinde o anda işlem yaptığı hesap bilgilerini görüntüler."
+"ÜTS'de kayıtlı bir kullanıcı, sistemdeki mevcut hesap bilgilerini nasıl görüntüleyebilir?","Giriş yaptıktan sonra, kullanıcı ekranın sağ üst köşesindeki kendi adını seçer. Sonrasında açılan menüden ""Hesap Bilgilerim"" seçeneğini tıklar. Kullanıcı Hesap Detayım penceresindeki Kullanıcı Bilgileri sekmesinde mevcut kullanıcı hesap bilgilerini görüntüler."
+"ÜTS'ye kayıtlı bir kullanıcı, şu anda kullanmakta olduğu hesap bilgilerini nasıl görebilir?","Sisteme giriş yaptıktan sonra, kullanıcı ekranın sağ üst köşesindeki kendi adına tıklar. Menüden ""Hesap Bilgilerim"" seçeneğini seçer. Açılan Kullanıcı Hesap Detayım penceresindeki Kullanıcı Bilgileri sekmesinde o anda kullandığı hesap bilgilerini görüntüler."
+"ÜTS'de kaydı bulunan bir kişi, mevcut kullanıcı hesap bilgilerini nasıl inceleyebilir?","Kullanıcı giriş yaptıktan sonra, ekranın sağ üst köşesindeki ismine tıklar. Menüden ""Hesap Bilgilerim"" seçeneğine tıklar. Kullanıcı Hesap Detayım penceresindeki Kullanıcı Bilgileri sekmesinde şu anda işlem yaptığı hesap bilgilerini görüntüler."
+"ÜTS'de kayıtlı bir kullanıcı, sistemdeki kendi hesap bilgilerini nasıl gözden geçirebilir?","Giriş yaptıktan sonra, kullanıcı ekranın sağ üst köşesindeki kendi adına dokunur. Ardından açılan menüden ""Hesap Bilgilerim"" seçeneğini seçer. Kullanıcı Hesap Detayım penceresindeki Kullanıcı Bilgileri sekmesinde mevcut hesap bilgilerini gösterir."
+"ÜTS'de kayıtlı bir kullanıcı, mevcut hesap bilgilerini nasıl denetleyebilir?","Kullanıcı sisteme giriş yaptıktan sonra, ekranın sağ üst köşesinde yer alan adına tıklar. Menüden ""Hesap Bilgilerim"" seçeneğine tıklar. Kullanıcı Hesap Detayım penceresindeki Kullanıcı Bilgileri sekmesinde o anda kullandığı hesap bilgilerini görüntüler."
+"ÜTS üzerinde kaydı olan biri, mevcut kullanıcı hesap bilgilerini nasıl görüntüleyebilir?","Giriş yaptıktan sonra, kullanıcı ekranın sağ üst köşesindeki kendi adını seçer. Sonrasında açılan menüden ""Hesap Bilgilerim"" seçeneğini tıklar. Kullanıcı Hesap Detayım penceresindeki Kullanıcı Bilgileri sekmesinde mevcut işlem yaptığı hesap bilgilerini gösterir."
+"ÜTS'de kayıtlı bir kullanıcı, şu anda kullanmakta olduğu hesabın bilgilerini nasıl öğrenebilir?","Giriş yaptıktan sonra, kullanıcı ekranın sağ üst köşesindeki kendi adını seçer. Sonrasında açılan menüden ""Hesap Bilgilerim"" seçeneğini tıklar. Kullanıcı Hesap Detayım penceresindeki Kullanıcı Bilgileri sekmesinde mevcut işlem yaptığı hesap bilgilerini gösterir."
+ÜTS nedir ve neyin kısaltmasıdır?,"ÜTS, Ürün Takip Sistemi için kullanılan kısa formdur."
